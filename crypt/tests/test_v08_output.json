@@ -1,0 +1,398 @@
+{
+  "results": {
+    "v8_version": {
+      "ok": true,
+      "info": "0.10.8"
+    },
+    "v8_no_goat_enemy": {
+      "ok": true,
+      "info": {
+        "keys": [
+          "glitchling",
+          "slop",
+          "watcher",
+          "ragetoaster",
+          "unfollow",
+          "lurker",
+          "nugget",
+          "replyguy",
+          "popup",
+          "lint",
+          "sock",
+          "drone",
+          "fork",
+          "bomber",
+          "heavy",
+          "bee",
+          "shardling",
+          "mini",
+          "burntend",
+          "butterblob",
+          "staticskull",
+          "spambot",
+          "doomscroll",
+          "jamjar",
+          "ratiowraith",
+          "crumbswarm",
+          "crumbfly",
+          "crumbmini"
+        ],
+        "goats": [],
+        "spawnedGoat": 0,
+        "waveHasGoat": false,
+        "hasFn": true,
+        "deathLine": true,
+        "relic": "POP-UP SPRING",
+        "relicD": "Get hit: fire a ring of crumbs"
+      }
+    },
+    "v8_new_enemies_defined": {
+      "ok": true,
+      "info": {
+        "missing": [],
+        "spr": [
+          {
+            "k": "burntend",
+            "ok": true,
+            "hd": true
+          },
+          {
+            "k": "butterblob",
+            "ok": true,
+            "hd": true
+          },
+          {
+            "k": "staticskull",
+            "ok": true,
+            "hd": true
+          },
+          {
+            "k": "spambot",
+            "ok": true,
+            "hd": true
+          },
+          {
+            "k": "doomscroll",
+            "ok": true,
+            "hd": true
+          },
+          {
+            "k": "jamjar",
+            "ok": true,
+            "hd": true
+          },
+          {
+            "k": "ratiowraith",
+            "ok": true,
+            "hd": true
+          },
+          {
+            "k": "crumbswarm",
+            "ok": true,
+            "hd": true
+          }
+        ],
+        "rage": true,
+        "spring": true,
+        "floors": {
+          "burntend": [
+            1,
+            2,
+            3
+          ],
+          "butterblob": [
+            1,
+            2,
+            3
+          ],
+          "staticskull": [
+            1,
+            2,
+            4,
+            5
+          ],
+          "spambot": [
+            2,
+            3,
+            4
+          ],
+          "doomscroll": [
+            3,
+            4,
+            5
+          ],
+          "jamjar": [
+            2,
+            3,
+            4
+          ],
+          "ratiowraith": [
+            3,
+            4,
+            5
+          ],
+          "crumbswarm": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "ragetoaster": [
+            1,
+            3
+          ]
+        },
+        "allSpr": true
+      }
+    },
+    "v8_new_enemies_in_pools": {
+      "ok": true,
+      "info": {
+        "got": {
+          "burntend": 406,
+          "butterblob": 418,
+          "staticskull": 372,
+          "spambot": 388,
+          "doomscroll": 270,
+          "jamjar": 432,
+          "ratiowraith": 321,
+          "crumbswarm": 545,
+          "ragetoaster": 219
+        },
+        "n": 320,
+        "all": true
+      }
+    },
+    "v8_spawn_damage_die": {
+      "ok": true,
+      "info": {
+        "out": {
+          "burntend": {
+            "spawned": true,
+            "hp0": 10,
+            "hp1": 6,
+            "hurt": true,
+            "died": true,
+            "err": null,
+            "n": 1,
+            "t": "burntend"
+          },
+          "butterblob": {
+            "spawned": true,
+            "hp0": 14,
+            "hp1": 8.399999999999999,
+            "hurt": true,
+            "died": true,
+            "err": null,
+            "n": 1,
+            "t": "butterblob"
+          },
+          "staticskull": {
+            "spawned": true,
+            "hp0": 9,
+            "hp1": 5.4,
+            "hurt": true,
+            "died": true,
+            "err": null,
+            "n": 1,
+            "t": "staticskull"
+          },
+          "spambot": {
+            "spawned": true,
+            "hp0": 16,
+            "hp1": 9.6,
+            "hurt": true,
+            "died": true,
+            "err": null,
+            "n": 1,
+            "t": "spambot"
+          },
+          "doomscroll": {
+            "spawned": true,
+            "hp0": 18,
+            "hp1": 10.8,
+            "hurt": true,
+            "died": true,
+            "err": null,
+            "n": 1,
+            "t": "doomscroll"
+          },
+          "jamjar": {
+            "spawned": true,
+            "hp0": 13,
+            "hp1": 7.8,
+            "hurt": true,
+            "died": true,
+            "err": null,
+            "n": 1,
+            "t": "jamjar"
+          },
+          "ratiowraith": {
+            "spawned": true,
+            "hp0": 11,
+            "hp1": 6.6,
+            "hurt": true,
+            "died": true,
+            "err": null,
+            "n": 1,
+            "t": "ratiowraith"
+          },
+          "crumbswarm": {
+            "spawned": true,
+            "hp0": 4,
+            "hp1": 2.4,
+            "hurt": true,
+            "died": true,
+            "err": null,
+            "n": 4,
+            "t": "crumbfly"
+          },
+          "ragetoaster": {
+            "spawned": true,
+            "hp0": 16,
+            "hp1": 9.6,
+            "hurt": true,
+            "died": true,
+            "err": null,
+            "n": 1,
+            "t": "ragetoaster"
+          }
+        },
+        "ok": true
+      }
+    },
+    "v8_ai_split": {
+      "ok": true,
+      "info": {
+        "died": true,
+        "n": 2,
+        "ok": true
+      }
+    },
+    "v8_ai_trail": {
+      "ok": true,
+      "info": {
+        "n": 4,
+        "tagged": 4,
+        "ok": true
+      }
+    },
+    "v8_ai_summon_cap": {
+      "ok": true,
+      "info": {
+        "n": 3,
+        "summons": 3,
+        "ok": true
+      }
+    },
+    "v8_ai_static_burst": {
+      "ok": true,
+      "info": {
+        "bursts": 1,
+        "shots": 2,
+        "ok": true
+      }
+    },
+    "v8_ai_laser_telegraph": {
+      "ok": true,
+      "info": {
+        "sawTell": true,
+        "sawFire": true,
+        "lasers": 1,
+        "ok": true
+      }
+    },
+    "v8_ai_rage_toast": {
+      "ok": true,
+      "info": {
+        "pop": 2,
+        "toast": false,
+        "ok": true
+      }
+    },
+    "v8_ai_ratio": {
+      "ok": true,
+      "info": {
+        "hits": 5,
+        "r0": 5,
+        "r": 10.5,
+        "popped": true,
+        "ok": true
+      }
+    },
+    "v8_ai_jam": {
+      "ok": true,
+      "info": {
+        "lobs": 1,
+        "puddles": 1,
+        "ebul": false,
+        "ok": true
+      }
+    },
+    "v8_perf_packed_844x390": {
+      "ok": true,
+      "info": {
+        "frames": 180,
+        "cpuAvg": 3.02,
+        "cpuP95": 3.9,
+        "cpuMax": 7.1,
+        "intervalAvg": 16.67,
+        "fps": 60,
+        "err": null,
+        "n": 14,
+        "v": "0.10.8"
+      }
+    },
+    "v8_viewports": {
+      "ok": true,
+      "info": [
+        {
+          "w": 844,
+          "h": 390,
+          "lefty": 0,
+          "mode": "play",
+          "err": null,
+          "v": "0.10.8"
+        },
+        {
+          "w": 390,
+          "h": 844,
+          "lefty": 0,
+          "mode": "play",
+          "err": null,
+          "v": "0.10.8"
+        },
+        {
+          "w": 740,
+          "h": 360,
+          "lefty": 0,
+          "mode": "play",
+          "err": null,
+          "v": "0.10.8"
+        },
+        {
+          "w": 1024,
+          "h": 600,
+          "lefty": 0,
+          "mode": "play",
+          "err": null,
+          "v": "0.10.8"
+        },
+        {
+          "w": 844,
+          "h": 390,
+          "lefty": 1,
+          "mode": "play",
+          "err": null,
+          "v": "0.10.8"
+        }
+      ]
+    },
+    "v8_no_console": {
+      "ok": true,
+      "info": []
+    }
+  },
+  "errors": [],
+  "sec": 58.03
+}

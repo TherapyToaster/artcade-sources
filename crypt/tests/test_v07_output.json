@@ -1,0 +1,323 @@
+{
+  "results": {
+    "v7_version": {
+      "ok": true,
+      "info": "0.10.8"
+    },
+    "v7_hooks_present": {
+      "ok": true,
+      "info": []
+    },
+    "v7_validate_clean": {
+      "ok": true,
+      "info": {
+        "errN": 0,
+        "sample": []
+      }
+    },
+    "v7_shapes_variety": {
+      "ok": true,
+      "info": {
+        "1x1": 2347,
+        "1x2": 171,
+        "L0": 71,
+        "2x1": 188,
+        "L2": 31,
+        "L1": 36,
+        "2x2": 117,
+        "closet": 20,
+        "L3": 17
+      }
+    },
+    "v7_closets": {
+      "ok": true,
+      "info": 20
+    },
+    "v7_door_alignment": {
+      "ok": true,
+      "info": 0
+    },
+    "v7_connectivity": {
+      "ok": true,
+      "info": {
+        "connected": 2998
+      }
+    },
+    "v7_special_rooms": {
+      "ok": true,
+      "info": {
+        "special": 334,
+        "kinds": {
+          "start": 240,
+          "normal": 990,
+          "arcade": 94,
+          "treasure": 240,
+          "miniboss": 240,
+          "boss": 240,
+          "shop": 240,
+          "secret": 474,
+          "super": 234,
+          "challenge": 87,
+          "curse": 84,
+          "shrine": 69
+        }
+      }
+    },
+    "v7_pit_styles": {
+      "ok": true,
+      "info": {
+        "stone": 709,
+        "void": 935,
+        "grid": 582,
+        "butter": 194,
+        "coil": 378,
+        "magma": 200
+      }
+    },
+    "v7_camera_bounds": {
+      "ok": true,
+      "info": {
+        "ok": true,
+        "want": {
+          "x": 175.27272727272725,
+          "y": 92.36363636363637,
+          "z": 0.88
+        },
+        "w2": {
+          "x": 0,
+          "y": 0,
+          "z": 0.88
+        },
+        "shape": "2x2",
+        "gw": 26,
+        "gh": 14,
+        "z": 0.88,
+        "pw": 448,
+        "ph": 256
+      }
+    },
+    "v7_minimap_shapes": {
+      "ok": true,
+      "info": {
+        "n": 13,
+        "rooms": 10,
+        "shapes": [
+          "2x2",
+          "closet",
+          "1x1"
+        ]
+      }
+    },
+    "v7_pit_autotile": {
+      "ok": true,
+      "info": {
+        "masks": [
+          38,
+          110,
+          76,
+          55,
+          255,
+          205,
+          19,
+          155,
+          137
+        ],
+        "n": 9,
+        "styles": [
+          "stone",
+          "void",
+          "grid",
+          "butter",
+          "coil",
+          "magma"
+        ],
+        "ok": true
+      }
+    },
+    "v7_toast_lord": {
+      "ok": true,
+      "info": {
+        "lord": true,
+        "items": {
+          "toaster": 1,
+          "crust": 1,
+          "butter": 1
+        }
+      }
+    },
+    "v7_bombs_keys": {
+      "ok": true,
+      "info": {
+        "bombs": 2,
+        "placed": true,
+        "keys": 2
+      }
+    },
+    "v7_xover_defined": {
+      "ok": true,
+      "info": {
+        "defined": true,
+        "spr": true,
+        "tag": true,
+        "inBase": true,
+        "shop": true,
+        "locked": true,
+        "unlocked": true,
+        "ids": [
+          "rubberskull",
+          "smokedet",
+          "forkoutlet",
+          "breadlord"
+        ],
+        "hd": 4
+      }
+    },
+    "v7_xover_pickup": {
+      "ok": true,
+      "info": {
+        "out": {
+          "rubberskull": {
+            "has": true,
+            "banner": "RUBBER SKULL SHOTS BOUNCE TO A SECOND FOE.  \u00b7 TOASTER PIT CROSSOVER"
+          },
+          "smokedet": {
+            "has": true,
+            "banner": "SMOKE DETECTOR WARNS OF TRAPS AND SECRETS. BEEPS NEAR TINTED ROCKS.  \u00b7 TOASTER PIT CROSSOVER"
+          },
+          "forkoutlet": {
+            "has": true,
+            "banner": "FORK IN THE OUTLET CHAIN LIGHTNING SHOTS. SMALL SELF-ZAP RISK.  \u00b7 TOASTER PIT CROSSOVER"
+          },
+          "breadlord": {
+            "has": true,
+            "banner": "THE BREADLORD A CROWNED BREAD FAMILIAR. COUNTS TOWARD TOAST LORD.  \u00b7 TOASTER PIT CROSSOVER"
+          }
+        },
+        "all": true
+      }
+    },
+    "v7_xover_rubber": {
+      "ok": true,
+      "info": {
+        "rubber": 1,
+        "rico": 1,
+        "hpA0": 80,
+        "hpB0": 80,
+        "hpA": 72,
+        "hpB": 74,
+        "deadA": false,
+        "deadB": false,
+        "bounced": true
+      }
+    },
+    "v7_xover_smoke": {
+      "ok": true,
+      "info": {
+        "has": true,
+        "before": false,
+        "after": true,
+        "beeped": 2,
+        "near": true,
+        "warned": true,
+        "secrets": [
+          true,
+          true
+        ]
+      }
+    },
+    "v7_xover_fork": {
+      "ok": true,
+      "info": {
+        "fork": 1,
+        "chain": 1,
+        "chained": true,
+        "zapped": true,
+        "hp0": 6,
+        "hp": 5,
+        "zaps": 1
+      }
+    },
+    "v7_xover_breadlord": {
+      "ok": true,
+      "info": {
+        "viaSub": {
+          "lord": true,
+          "up": true,
+          "famOn": true
+        },
+        "viaUp": {
+          "lord": true,
+          "mid": true,
+          "up": true
+        },
+        "famShots": 2,
+        "fam": true,
+        "ehp": 28.16
+      }
+    },
+    "v7_xover_spawns": {
+      "ok": true,
+      "info": {
+        "got": {
+          "rubberskull": 72,
+          "smokedet": 59,
+          "forkoutlet": 58,
+          "breadlord": 52
+        },
+        "n": 320,
+        "all": true
+      }
+    },
+    "v7_viewports": {
+      "ok": true,
+      "info": [
+        {
+          "w": 844,
+          "h": 390,
+          "lefty": 0,
+          "mode": "play",
+          "err": null,
+          "v": "0.10.8"
+        },
+        {
+          "w": 390,
+          "h": 844,
+          "lefty": 0,
+          "mode": "play",
+          "err": null,
+          "v": "0.10.8"
+        },
+        {
+          "w": 740,
+          "h": 360,
+          "lefty": 0,
+          "mode": "play",
+          "err": null,
+          "v": "0.10.8"
+        },
+        {
+          "w": 1024,
+          "h": 600,
+          "lefty": 0,
+          "mode": "play",
+          "err": null,
+          "v": "0.10.8"
+        },
+        {
+          "w": 844,
+          "h": 390,
+          "lefty": 1,
+          "mode": "play",
+          "err": null,
+          "v": "0.10.8"
+        }
+      ]
+    },
+    "v7_no_console": {
+      "ok": true,
+      "info": []
+    }
+  },
+  "errors": [],
+  "sec": 86.9
+}

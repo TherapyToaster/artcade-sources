@@ -1,0 +1,450 @@
+{
+ "v4_version": {
+  "ok": true,
+  "info": "0.10.8"
+ },
+ "v4_gen_terrain_kegs_cages_valid": {
+  "ok": true,
+  "info": {
+   "errs": [],
+   "nerr": 0,
+   "terr": 1886,
+   "rooms": 442,
+   "kegs": 1217,
+   "cageFloors": 240,
+   "floors": 240,
+   "flags": 240,
+   "outer": 0,
+   "doorBlk": 0,
+   "det": true
+  }
+ },
+ "v4_sprites_complete": {
+  "ok": true,
+  "info": []
+ },
+ "v4_terrain_destruction": {
+  "ok": true,
+  "info": {
+   "solidBefore": true,
+   "after1": [
+    false,
+    false,
+    false,
+    true,
+    true
+   ],
+   "shards": 36,
+   "solidAfter": false,
+   "sg": 0,
+   "chip": 1.2,
+   "heavy": 6,
+   "wallsSolid": true,
+   "doorsShut": true,
+   "broken": 4
+  }
+ },
+ "v4_keg_chain_reaction": {
+  "ok": true,
+  "info": {
+   "deadAt": [
+    0,
+    12,
+    23,
+    34
+   ],
+   "maxShake": 11,
+   "enemyHurt": true,
+   "playerHurt": true,
+   "scorched": true,
+   "chain": 4
+  }
+ },
+ "v4_panic_near_lit_keg_and_on_fire": {
+  "ok": true,
+  "info": {
+   "lit": true,
+   "d0": 22,
+   "d1": 60.866980034673645,
+   "panicked": 35,
+   "burnPanic": 20
+  }
+ },
+ "v4_cage_rescue_extra_life": {
+  "ok": true,
+  "info": {
+   "hero": "glitch",
+   "enemySafe": true,
+   "dead": true,
+   "lives": 1,
+   "swapTo": "glitch",
+   "banner": "SKULL RESCUED!",
+   "freed": 1,
+   "rescues": 1
+  }
+ },
+ "v4_bro_swap_respawn_keeps_items": {
+  "ok": true,
+  "info": {
+   "over": false,
+   "hero": "glitch",
+   "items": [
+    "rgb",
+    "spork",
+    "lightbar"
+   ],
+   "gold": 33,
+   "hp": 4,
+   "max": 4,
+   "lives": 0,
+   "intro": true,
+   "pierce": 1,
+   "overAfter": true,
+   "noSwapHero": "butter",
+   "noSwapOver": false
+  }
+ },
+ "v4_fuse_bun_bomber": {
+  "ok": true,
+  "info": {
+   "lit": true,
+   "d0": 99.91999999999996,
+   "boomAt": 51,
+   "hurt": true,
+   "litKill": 1,
+   "unlitKill": 0
+  }
+ },
+ "v4_heavy_loaf": {
+  "ok": true,
+  "info": {
+   "spun": 36,
+   "heavyB": 11,
+   "th": [
+    0,
+    12,
+    12
+   ],
+   "hp": 34
+  }
+ },
+ "v4_hero_specials_keys_cooldown": {
+  "ok": true,
+  "info": {
+   "toasty": {
+    "cd": 538,
+    "slide": false,
+    "strikes": 6,
+    "nades": 0,
+    "moved": 0,
+    "kills": 3,
+    "gold": 0,
+    "pounds": 0,
+    "goldKills": 0,
+    "again": false,
+    "cd0": 449
+   },
+   "butter": {
+    "cd": 412,
+    "slide": true,
+    "strikes": 0,
+    "nades": 0,
+    "moved": 33.60000000000002,
+    "kills": 3,
+    "gold": 0,
+    "pounds": 1,
+    "goldKills": 0,
+    "again": false,
+    "cd0": 310
+   },
+   "glitch": {
+    "cd": 297,
+    "slide": false,
+    "strikes": 0,
+    "nades": 0,
+    "moved": 88,
+    "kills": 1,
+    "gold": 0,
+    "pounds": 0,
+    "goldKills": 0,
+    "again": false,
+    "cd0": 189
+   },
+   "pyrite": {
+    "cd": 413,
+    "slide": false,
+    "strikes": 0,
+    "nades": 1,
+    "moved": 0,
+    "kills": 3,
+    "gold": 0,
+    "pounds": 0,
+    "goldKills": 3,
+    "again": false,
+    "cd0": 310
+   }
+  }
+ },
+ "v4_checkpoint_flag_raise": {
+  "ok": true,
+  "info": {
+   "before": false,
+   "up": true,
+   "card": true,
+   "blanks": 1,
+   "flags": 1,
+   "flagTile": {
+    "x": 1,
+    "y": 1
+   }
+  }
+ },
+ "v4_hero_intro_freeze_frame": {
+  "ok": true,
+  "info": {
+   "frozen": true,
+   "err": null,
+   "on": true,
+   "skipped": true
+  }
+ },
+ "v4_touch_special_button_layout": {
+  "ok": true,
+  "info": {
+   "844x390": {
+    "ov": [],
+    "inside": true,
+    "side": true,
+    "used": true,
+    "spec": [
+     645,
+     211,
+     689,
+     255
+    ]
+   },
+   "390x844": {
+    "ov": [],
+    "inside": true,
+    "side": true,
+    "used": true,
+    "spec": [
+     203,
+     677,
+     247,
+     721
+    ]
+   },
+   "740x360": {
+    "ov": [],
+    "inside": true,
+    "side": true,
+    "used": true,
+    "spec": [
+     550,
+     190,
+     594,
+     234
+    ]
+   },
+   "1024x600": {
+    "ov": [],
+    "inside": true,
+    "side": true,
+    "used": true,
+    "spec": [
+     794,
+     403,
+     846,
+     455
+    ]
+   },
+   "844x390-lefty": {
+    "ov": [],
+    "inside": true,
+    "side": true,
+    "used": true,
+    "spec": [
+     155,
+     211,
+     199,
+     255
+    ]
+   },
+   "390x844-lefty": {
+    "ov": [],
+    "inside": true,
+    "side": true,
+    "used": true,
+    "spec": [
+     143,
+     677,
+     187,
+     721
+    ]
+   },
+   "740x360-lefty": {
+    "ov": [],
+    "inside": true,
+    "side": true,
+    "used": true,
+    "spec": [
+     146,
+     190,
+     190,
+     234
+    ]
+   },
+   "1024x600-lefty": {
+    "ov": [],
+    "inside": true,
+    "side": true,
+    "used": true,
+    "spec": [
+     178,
+     403,
+     230,
+     455
+    ]
+   }
+  }
+ },
+ "v4_bot_runs_no_softlock": {
+  "ok": true,
+  "info": [
+   {
+    "mode": "over",
+    "maxFloor": 4,
+    "stuck": false,
+    "terr": 15,
+    "kegs": 19,
+    "rescued": 3,
+    "specs": 30,
+    "err": null,
+    "last": {
+     "won": true,
+     "bank": 126,
+     "floor": 4,
+     "kills": 176,
+     "hero": "toasty"
+    },
+    "hero": "toasty",
+    "god": true
+   },
+   {
+    "mode": "over",
+    "maxFloor": 4,
+    "stuck": false,
+    "terr": 12,
+    "kegs": 16,
+    "rescued": 3,
+    "specs": 30,
+    "err": null,
+    "last": {
+     "won": true,
+     "bank": 160,
+     "floor": 4,
+     "kills": 133,
+     "hero": "butter"
+    },
+    "hero": "butter",
+    "god": true
+   },
+   {
+    "mode": "over",
+    "maxFloor": 4,
+    "stuck": false,
+    "terr": 10,
+    "kegs": 14,
+    "rescued": 5,
+    "specs": 18,
+    "err": null,
+    "last": {
+     "won": true,
+     "bank": 128,
+     "floor": 4,
+     "kills": 137,
+     "hero": "glitch"
+    },
+    "hero": "glitch",
+    "god": true
+   },
+   {
+    "mode": "over",
+    "maxFloor": 4,
+    "stuck": false,
+    "terr": 11,
+    "kegs": 26,
+    "rescued": 4,
+    "specs": 40,
+    "err": null,
+    "last": {
+     "won": true,
+     "bank": 324,
+     "floor": 4,
+     "kills": 212,
+     "hero": "pyrite"
+    },
+    "hero": "pyrite",
+    "god": true
+   },
+   {
+    "mode": "over",
+    "maxFloor": 2,
+    "stuck": false,
+    "terr": 0,
+    "kegs": 6,
+    "rescued": 1,
+    "specs": 10,
+    "err": null,
+    "last": {
+     "won": false,
+     "bank": 38,
+     "floor": 2,
+     "kills": 45,
+     "hero": "pyrite"
+    },
+    "hero": "toasty",
+    "god": false
+   },
+   {
+    "mode": "over",
+    "maxFloor": 4,
+    "stuck": false,
+    "terr": 12,
+    "kegs": 20,
+    "rescued": 2,
+    "specs": 40,
+    "err": null,
+    "last": {
+     "won": true,
+     "bank": 218,
+     "floor": 4,
+     "kills": 182,
+     "hero": "butter"
+    },
+    "hero": "butter",
+    "god": false
+   }
+  ]
+ },
+ "v4_perf_phone_explosions_60fps": {
+  "ok": true,
+  "info": {
+   "fps": 60,
+   "slow": 0,
+   "n": 270,
+   "err": null
+  }
+ },
+ "v4_no_console_errors": {
+  "ok": true,
+  "info": []
+ },
+ "_meta": {
+  "url": "http://127.0.0.1:8931/index.html",
+  "seconds": 229.8,
+  "passed": 17,
+  "total": 17
+ }
+}

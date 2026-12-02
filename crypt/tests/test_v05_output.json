@@ -1,0 +1,222 @@
+{
+  "pass": 16,
+  "fail": 0,
+  "n": 16,
+  "sec": 36.99,
+  "results": {
+    "v5_version": {
+      "ok": true,
+      "info": "0.10.8"
+    },
+    "v5_hooks_present": {
+      "ok": true,
+      "info": []
+    },
+    "v5_twelve_minis": {
+      "ok": true,
+      "info": [
+        "cyborg",
+        "stogie",
+        "hive",
+        "facet",
+        "pyrite",
+        "flame",
+        "poly",
+        "winged",
+        "totem",
+        "mirror",
+        "scream",
+        "quartz"
+      ]
+    },
+    "v5_quartz_king_named": {
+      "ok": true,
+      "info": "THE QUARTZ KING"
+    },
+    "v5_screamer_named": {
+      "ok": true,
+      "info": "THE CHROME SCREAMER"
+    },
+    "v5_sprites_complete": {
+      "ok": true,
+      "info": []
+    },
+    "v5_gen_mini_pits_traps_valid": {
+      "ok": true,
+      "info": {
+        "nerr": 0,
+        "errs": [],
+        "floors": 160,
+        "minis": 160,
+        "screamN": 40,
+        "screamAt": [
+          3,
+          4,
+          3,
+          4,
+          3,
+          4,
+          3,
+          4
+        ],
+        "pits": 6828,
+        "traps": 1065,
+        "det": true,
+        "poolBad": [],
+        "seen": {
+          "hive": 8,
+          "modem": 12,
+          "scream": 40,
+          "kettle": 19,
+          "quartz": 10,
+          "notif": 6,
+          "snow": 12,
+          "stogie": 8,
+          "facet": 8,
+          "totem": 4,
+          "winged": 2,
+          "poly": 3,
+          "pyrite": 7,
+          "flame": 4,
+          "cyborg": 13,
+          "mirror": 4
+        }
+      }
+    },
+    "v5_scream_once_per_run_floor_3_or_4": {
+      "ok": true,
+      "info": {
+        "n": 40,
+        "at": [
+          3,
+          4,
+          3,
+          4,
+          3,
+          4,
+          3,
+          4
+        ]
+      }
+    },
+    "v5_pit_fall_respawn_and_hover": {
+      "ok": true,
+      "info": {
+        "mid": {
+          "hp": 5,
+          "fallT": 36,
+          "inv": 55,
+          "atPit": true
+        },
+        "done": {
+          "hp": 5,
+          "fallT": 0,
+          "inv": 8,
+          "atPit": false,
+          "falls": 1,
+          "whoops": true
+        },
+        "hoverBlocked": true,
+        "gap": true,
+        "jumped": true,
+        "wide": true,
+        "fellRoll": true
+      }
+    },
+    "v5_pits_block_ai_but_knockback_kills": {
+      "ok": true,
+      "info": {
+        "avoided": true,
+        "killed": true,
+        "flyer": true,
+        "ex": 186.9561762288588,
+        "ey": 63.606911237146214
+      }
+    },
+    "v5_traps_hurt_player_and_enemies": {
+      "ok": true,
+      "info": {
+        "spike": {
+          "p": true,
+          "e": true
+        },
+        "zap": {
+          "p": true,
+          "e": true,
+          "st": "on",
+          "on": true,
+          "t": 57
+        },
+        "turret": {
+          "e": true,
+          "shots": 0,
+          "hp": 16
+        },
+        "plate": true,
+        "slick": true,
+        "wheel": true,
+        "blankOff": true
+      }
+    },
+    "v5_each_mini_spawns_and_drops_loot": {
+      "ok": true,
+      "info": {
+        "missing": [],
+        "hover": true,
+        "void": true,
+        "total": 12,
+        "quartz": {
+          "spawned": 1,
+          "left": 0,
+          "loot": 90,
+          "kills": 12,
+          "killFlag": true,
+          "name": "THE QUARTZ KING"
+        },
+        "scream": {
+          "spawned": 1,
+          "left": 0,
+          "loot": 83,
+          "kills": 11,
+          "killFlag": true,
+          "name": "THE CHROME SCREAMER"
+        },
+        "poly": {
+          "spawned": 5,
+          "left": 0,
+          "loot": 55,
+          "kills": 7,
+          "killFlag": true,
+          "name": "THE LOW-POLY FIVE"
+        }
+      }
+    },
+    "v5_quartz_shards_pillars_shatter": {
+      "ok": true,
+      "info": {
+        "shards": 2,
+        "crown": 4,
+        "pillars": 6,
+        "phase": true,
+        "st": "shatter"
+      }
+    },
+    "v5_hover_crumbs_item": {
+      "ok": true,
+      "info": {
+        "h": 1,
+        "from": 0,
+        "item": true
+      }
+    },
+    "v5_viewports_and_lefty_boot": {
+      "ok": true,
+      "info": []
+    },
+    "v5_no_page_errors": {
+      "ok": true,
+      "info": []
+    }
+  },
+  "errors": []
+}

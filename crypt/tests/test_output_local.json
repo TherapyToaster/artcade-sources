@@ -1,0 +1,275 @@
+{
+ "gen_200_floors_valid": {
+  "ok": true,
+  "info": {
+   "bad": [],
+   "f1": {
+    "min": 8,
+    "max": 10,
+    "avg": 8.94
+   },
+   "f2": {
+    "min": 10,
+    "max": 12,
+    "avg": 10.95
+   },
+   "secrets": 200,
+   "maxTries": 6,
+   "bossDist": {
+    "min": 3,
+    "max": 9,
+    "avg": 4.17
+   },
+   "determinism": true
+  }
+ },
+ "gen_room_counts": {
+  "ok": true,
+  "info": {
+   "f1": {
+    "min": 8,
+    "max": 10,
+    "avg": 8.94
+   },
+   "f2": {
+    "min": 10,
+    "max": 12,
+    "avg": 10.95
+   }
+  }
+ },
+ "gen_boss_far_from_start": {
+  "ok": true,
+  "info": {
+   "min": 3,
+   "max": 9,
+   "avg": 4.17
+  }
+ },
+ "gen_deterministic_per_seed": {
+  "ok": true,
+  "info": null
+ },
+ "gen_secret_room_most_floors": {
+  "ok": true,
+  "info": {
+   "floors_with_secret": 200,
+   "of": 200
+  }
+ },
+ "live_rooms_connected_boss_reachable": {
+  "ok": true,
+  "info": {
+   "reached": 10,
+   "main": 10,
+   "bossReached": true,
+   "back": true
+  }
+ },
+ "desktop_wasd_arrows_mouse": {
+  "ok": true,
+  "info": {
+   "moved": 28.929879068423872,
+   "arrowShots": 2,
+   "mouseShotsRight": 2
+  }
+ },
+ "bot_full_run_toasty": {
+  "ok": true,
+  "info": {
+   "rooms_visited": 18,
+   "kinds": [
+    "boss",
+    "normal",
+    "secret",
+    "start",
+    "treasure"
+   ],
+   "banked": 36,
+   "soda_unlocked": true,
+   "title": "CRYPT CLEARED"
+  }
+ },
+ "death_or_clear_to_hub_to_new_run": {
+  "ok": true,
+  "info": {
+   "hub": "hub",
+   "select": true,
+   "newRun": [
+    "play",
+    1,
+    2
+   ]
+  }
+ },
+ "bot_full_run_butter": {
+  "ok": true,
+  "info": {
+   "rooms_visited": 18,
+   "kinds": [
+    "boss",
+    "normal",
+    "secret",
+    "shop",
+    "start",
+    "treasure"
+   ],
+   "banked": 24,
+   "soda_unlocked": true,
+   "title": "CRYPT CLEARED"
+  }
+ },
+ "bot_full_run_glitch": {
+  "ok": true,
+  "info": {
+   "rooms_visited": 17,
+   "kinds": [
+    "boss",
+    "normal",
+    "secret",
+    "shop"
+   ],
+   "banked": 35,
+   "soda_unlocked": true,
+   "title": "CRYPT CLEARED"
+  }
+ },
+ "death_banks_75_percent": {
+  "ok": true,
+  "info": {
+   "mode": "over",
+   "gold": 30,
+   "deaths": 1
+  }
+ },
+ "hub_npcs_open_by_walking_in": {
+  "ok": true,
+  "info": [
+   "BRICK THE TOASTMASTER",
+   "THE STONE PLACE WIZARD",
+   "THE OFFICE CAT"
+  ]
+ },
+ "save_load_meta_progress": {
+  "ok": true,
+  "info": {
+   "saved": {
+    "g": 270,
+    "up": {
+     "hp": 2,
+     "dmg": 1,
+     "purse": 1,
+     "luck": 0
+    },
+    "rel": [
+     "halo"
+    ],
+    "h": [
+     "toasty",
+     "butter",
+     "glitch",
+     "pyrite"
+    ]
+   },
+   "run_applies": {
+    "maxhp": 10,
+    "dmg": 4,
+    "gold": 5,
+    "pool": true
+   }
+  }
+ },
+ "upgrades_apply_to_new_run": {
+  "ok": true,
+  "info": {
+   "maxhp": 10,
+   "dmg": 4,
+   "gold": 5,
+   "pool": true
+  }
+ },
+ "corrupt_save_falls_back_cleanly": {
+  "ok": true,
+  "info": {
+   "gold": 0,
+   "heroes": [
+    "toasty",
+    "butter",
+    "glitch"
+   ],
+   "mode": "title"
+  }
+ },
+ "music_unique_per_floor": {
+  "ok": true,
+  "info": {
+   "seeds_ok": 50,
+   "of": 50
+  }
+ },
+ "touch_layout_844x390": {
+  "ok": true,
+  "info": {
+   "overlaps": [],
+   "on_screen": true,
+   "sticks_over_room": []
+  }
+ },
+ "touch_controls_move_aim_tap_hold_auto": {
+  "ok": true,
+  "info": {
+   "moved": 35.2,
+   "aimShotsUp": 1,
+   "tapShots": 1,
+   "holdShotsTotal": 6,
+   "autoFire": 2,
+   "mapBtn": true,
+   "pause": "pause"
+  }
+ },
+ "touch_layout_740x360": {
+  "ok": true,
+  "info": {
+   "overlaps": [],
+   "on_screen": true,
+   "sticks_over_room": []
+  }
+ },
+ "touch_layout_915x412": {
+  "ok": true,
+  "info": {
+   "overlaps": [],
+   "on_screen": true,
+   "sticks_over_room": []
+  }
+ },
+ "touch_layout_667x375": {
+  "ok": true,
+  "info": {
+   "overlaps": [],
+   "on_screen": true,
+   "sticks_over_room": [
+    "room/jl",
+    "room/jr"
+   ]
+  }
+ },
+ "touch_layout_932x430": {
+  "ok": true,
+  "info": {
+   "overlaps": [],
+   "on_screen": true,
+   "sticks_over_room": []
+  }
+ },
+ "no_console_errors": {
+  "ok": true,
+  "info": []
+ },
+ "_meta": {
+  "url": "http://127.0.0.1:8931/index.html",
+  "seconds": 32.2,
+  "passed": 24,
+  "total": 24
+ }
+}

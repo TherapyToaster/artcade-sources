@@ -1,0 +1,119 @@
+{
+  "pass": 11,
+  "fail": 0,
+  "n": 11,
+  "sec": 35.48,
+  "results": {
+    "v6_version": {
+      "ok": true,
+      "info": "0.10.8"
+    },
+    "v6_hooks_present": {
+      "ok": true,
+      "info": []
+    },
+    "v6_assets_load": {
+      "ok": true,
+      "info": {
+        "nft": {
+          "r": true,
+          "e": false,
+          "w": 384
+        },
+        "ids": {
+          "n": 47,
+          "uniq": 47,
+          "cell": 48,
+          "w": 384,
+          "h": 288
+        }
+      }
+    },
+    "v6_art_seeded_no_door_overlap": {
+      "ok": true,
+      "info": {
+        "floors": 96,
+        "rooms": 1199,
+        "arts": 3578,
+        "avg": 2.98,
+        "zero": 0,
+        "hits": [],
+        "nhit": 0,
+        "det": true,
+        "uniq": 47
+      }
+    },
+    "v6_wall_art_renders": {
+      "ok": true,
+      "info": {
+        "n": 3,
+        "hits": [],
+        "renderErr": null,
+        "ids": [
+          "portrait",
+          "red",
+          "neon"
+        ]
+      }
+    },
+    "v6_hub_gallery": {
+      "ok": true,
+      "info": {
+        "n": 7,
+        "gallery": 4,
+        "renderErr": null
+      }
+    },
+    "v6_smoke_particle_caps": {
+      "ok": true,
+      "info": {
+        "hi": {
+          "smoke": 80,
+          "cap": 80,
+          "fx": 80,
+          "hi": true
+        },
+        "after": {
+          "fx": 102,
+          "cap": 220
+        },
+        "lo": {
+          "smoke": 14,
+          "cap": 14,
+          "fx": 14,
+          "hi": false
+        }
+      }
+    },
+    "v6_effects_toggle": {
+      "ok": true,
+      "info": {
+        "default": {
+          "fxq": 1,
+          "hi": true
+        },
+        "tog": {
+          "a": true,
+          "b": true,
+          "c": true
+        }
+      }
+    },
+    "v6_effects_auto_low_helper": {
+      "ok": true,
+      "info": {
+        "lo": true,
+        "hi": true
+      }
+    },
+    "v6_viewports_and_lefty_boot": {
+      "ok": true,
+      "info": []
+    },
+    "v6_no_page_errors": {
+      "ok": true,
+      "info": []
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="format-detection" content="telephone=no">
+  <title>Skullz: Crumb Dungeon</title>
+  <link rel="icon" href="favicon.ico">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    @font-face { font-family: "Gloria Hallelujah"; src: url("assets/fonts/GloriaHallelujah-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: swap; }
+    @font-face { font-family: "Permanent Marker"; src: url("assets/fonts/PermanentMarker-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: swap; }
+  </style>
+<script src="https://therapytoaster.github.io/tt-live/arcade/hs-report-v1.js" data-slug="crumb-dungeon"></script></head>
+<body>
+  <div id="bezel">
+    <div id="crt">
+      <canvas id="game" width="1280" height="720" tabindex="0" aria-label="Skullz: Crumb Dungeon"></canvas>
+    </div>
+  </div>
+  <p class="hint">
+    Click a row or column arrow, or drag a row or column, to slide it one step (wraps around).
+    Match 4 or more tiles to fire. 7+ is an ultimate.
+    <kbd>Space</kbd> ends your turn.
+    <kbd>Enter</kbd> confirms.
+    <kbd>Esc</kbd> cancels targeting.
+    <kbd>M</kbd> mutes. <kbd>F</kbd> toggles reduced effects. <kbd>H</kbd> shows how to play.
+    Jam is fruit jam, never blood.
+    &nbsp;·&nbsp; Open this file or run <code>python3 -m http.server</code> in this folder.
+  </p>
+  <script src="js/data_embed.js"></script>
+  <script src="js/atlas.js"></script>
+  <script src="js/board.js"></script>
+  <script src="js/heroes.js"></script>
+  <script src="js/sprites.js"></script>
+  <script src="js/fx.js"></script>
+  <script src="js/cutout.js"></script>
+  <script src="js/cutout-enemies.js"></script>
+  <script src="js/cutout-enemies-designs.js"></script>
+  <script src="js/cutout-art.js"></script>
+  <script src="js/cutout-complete.js"></script>
+  <script src="js/anim.js"></script>
+  <script src="js/touch.js"></script>
+  <script src="js/game.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

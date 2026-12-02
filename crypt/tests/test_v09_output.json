@@ -1,0 +1,395 @@
+{
+  "pass": 13,
+  "fail": 0,
+  "total": 13,
+  "secs": 19.62,
+  "results": {
+    "v9_version": {
+      "ok": true,
+      "info": "0.10.8"
+    },
+    "v9_hooks_exported": {
+      "ok": true,
+      "info": []
+    },
+    "v9_data_shape": {
+      "ok": true,
+      "info": {
+        "version": "0.10.8",
+        "name": "THE MIRROR FEED",
+        "items": [
+          "mirrorshard",
+          "splitpreview",
+          "mutedstory"
+        ],
+        "minis": [
+          "doppel",
+          "buffer"
+        ],
+        "coreN": 12,
+        "newN": 6,
+        "allN": 18,
+        "ids": [
+          "kettle",
+          "notif",
+          "modem",
+          "snow",
+          "doppel",
+          "buffer"
+        ],
+        "voidOnCore": true,
+        "relics": true,
+        "cyan": true,
+        "arts": {
+          "kettle": {
+            "n": true,
+            "s0": true
+          },
+          "notif": {
+            "n": true,
+            "s0": true
+          },
+          "modem": {
+            "n": true,
+            "s0": true
+          },
+          "snow": {
+            "n": true,
+            "s0": true
+          },
+          "doppel": {
+            "n": true,
+            "s0": true
+          },
+          "buffer": {
+            "n": true,
+            "s0": true
+          }
+        },
+        "feedArt": true,
+        "personas": []
+      }
+    },
+    "v9_mirror_spawns_once_on_mid_floor": {
+      "ok": true,
+      "info": {
+        "bad": 0,
+        "sample": [
+          {
+            "s": 1,
+            "n": 2,
+            "okN": true,
+            "f1": 0,
+            "fn": 1,
+            "fo": 0,
+            "has": true
+          },
+          {
+            "s": 2,
+            "n": 3,
+            "okN": true,
+            "f1": 0,
+            "fn": 1,
+            "fo": 0,
+            "has": true
+          },
+          {
+            "s": 3,
+            "n": 2,
+            "okN": true,
+            "f1": 0,
+            "fn": 1,
+            "fo": 0,
+            "has": true
+          },
+          {
+            "s": 4,
+            "n": 3,
+            "okN": true,
+            "f1": 0,
+            "fn": 1,
+            "fo": 0,
+            "has": true
+          },
+          {
+            "s": 5,
+            "n": 2,
+            "okN": true,
+            "f1": 0,
+            "fn": 1,
+            "fo": 0,
+            "has": true
+          },
+          {
+            "s": 6,
+            "n": 3,
+            "okN": true,
+            "f1": 0,
+            "fn": 1,
+            "fo": 0,
+            "has": true
+          },
+          {
+            "s": 7,
+            "n": 2,
+            "okN": true,
+            "f1": 0,
+            "fn": 1,
+            "fo": 0,
+            "has": true
+          },
+          {
+            "s": 8,
+            "n": 3,
+            "okN": true,
+            "f1": 0,
+            "fn": 1,
+            "fo": 0,
+            "has": true
+          }
+        ],
+        "n2": 12,
+        "n3": 12
+      }
+    },
+    "v9_enter_exit_mirror": {
+      "ok": true,
+      "info": {
+        "before": {
+          "mirror": false,
+          "feed": true,
+          "broken": false,
+          "roomId": 3,
+          "gx": 4,
+          "doors": [
+            "n",
+            "s",
+            "w"
+          ],
+          "floor": 2
+        },
+        "broke": true,
+        "inside": {
+          "entered": true,
+          "mirror": true,
+          "static": true,
+          "timer": 3300,
+          "song": "mirror",
+          "name": "THE MIRROR FEED",
+          "destKind": "normal",
+          "destFeed": true,
+          "destExit": true,
+          "unlocked": true,
+          "seen": true,
+          "tinted": 6,
+          "rooms": 13,
+          "flipBad": 0,
+          "reflect": true,
+          "mMini": "buffer",
+          "relic": "mutedstory",
+          "flipSample": []
+        },
+        "after": {
+          "left": true,
+          "mirror": false,
+          "static": false,
+          "floor": 2,
+          "backFeed": true,
+          "stillUnlock": true
+        },
+        "found": {
+          "roomId": 3,
+          "x": 10,
+          "y": 5,
+          "broken": false,
+          "exit": false,
+          "floor": 2,
+          "mirror": false
+        },
+        "went": true,
+        "n": 2
+      }
+    },
+    "v9_flipped_layout_and_reward": {
+      "ok": true,
+      "info": {
+        "entered": true,
+        "mirror": true,
+        "static": true,
+        "timer": 3300,
+        "song": "mirror",
+        "name": "THE MIRROR FEED",
+        "destKind": "normal",
+        "destFeed": true,
+        "destExit": true,
+        "unlocked": true,
+        "seen": true,
+        "tinted": 6,
+        "rooms": 13,
+        "flipBad": 0,
+        "reflect": true,
+        "mMini": "buffer",
+        "relic": "mutedstory",
+        "flipSample": []
+      }
+    },
+    "v9_save_persists_discovery": {
+      "ok": true,
+      "info": {
+        "unlock": true,
+        "relic": true,
+        "it": "mutedstory",
+        "seen": true
+      }
+    },
+    "v9_save_survives_reload": {
+      "ok": true,
+      "info": {
+        "unlock": true,
+        "relics": [
+          "mutedstory"
+        ],
+        "cyanSkin": true
+      }
+    },
+    "v9_new_minis_spawn_and_die": {
+      "ok": true,
+      "info": {
+        "missing": [],
+        "kills": {
+          "kettle": {
+            "spawned": 1,
+            "left": 0,
+            "loot": 7,
+            "kill": true,
+            "fired": true,
+            "err": null,
+            "name": "THE WHISTLING KETTLE"
+          },
+          "notif": {
+            "spawned": 1,
+            "left": 0,
+            "loot": 13,
+            "kill": true,
+            "fired": false,
+            "err": null,
+            "name": "PUSH NOTIF"
+          },
+          "modem": {
+            "spawned": 1,
+            "left": 0,
+            "loot": 19,
+            "kill": true,
+            "fired": true,
+            "err": null,
+            "name": "THE HANDSHAKE"
+          },
+          "snow": {
+            "spawned": 1,
+            "left": 0,
+            "loot": 27,
+            "kill": true,
+            "fired": true,
+            "err": null,
+            "name": "DEAD AIR"
+          },
+          "doppel": {
+            "spawned": 1,
+            "left": 0,
+            "loot": 34,
+            "kill": true,
+            "fired": true,
+            "err": null,
+            "name": "YOUR OWN STATIC"
+          },
+          "buffer": {
+            "spawned": 1,
+            "left": 0,
+            "loot": 42,
+            "kill": true,
+            "fired": true,
+            "err": null,
+            "name": "THE BUFFERING WHEEL"
+          }
+        }
+      }
+    },
+    "v9_void_crumb_stays_on_original_12": {
+      "ok": true,
+      "info": {
+        "void": true,
+        "cyan": false,
+        "core": true,
+        "newBeaten": false
+      }
+    },
+    "v9_cyan_static_after_all_minis": {
+      "ok": true,
+      "info": {
+        "cyan": true,
+        "all": true,
+        "void": true
+      }
+    },
+    "v9_viewports_and_lefty": {
+      "ok": true,
+      "info": [
+        {
+          "w": 844,
+          "h": 390,
+          "lefty": false,
+          "mode": "play",
+          "v": "0.10.8",
+          "mirror": true,
+          "err": null,
+          "fx": 0
+        },
+        {
+          "w": 390,
+          "h": 844,
+          "lefty": false,
+          "mode": "play",
+          "v": "0.10.8",
+          "mirror": true,
+          "err": null,
+          "fx": 0
+        },
+        {
+          "w": 740,
+          "h": 360,
+          "lefty": false,
+          "mode": "play",
+          "v": "0.10.8",
+          "mirror": true,
+          "err": null,
+          "fx": 0
+        },
+        {
+          "w": 1024,
+          "h": 600,
+          "lefty": false,
+          "mode": "play",
+          "v": "0.10.8",
+          "mirror": true,
+          "err": null,
+          "fx": 0
+        },
+        {
+          "w": 844,
+          "h": 390,
+          "lefty": true,
+          "mode": "play",
+          "v": "0.10.8",
+          "mirror": true,
+          "err": null,
+          "fx": 0
+        }
+      ]
+    },
+    "v9_no_page_errors": {
+      "ok": true,
+      "info": []
+    }
+  },
+  "errs": []
+}

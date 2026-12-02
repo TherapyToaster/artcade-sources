@@ -1,0 +1,23 @@
+{
+  "collection_note": "Data-driven heroes from the SkulRz PFP collection. Stats and abilities come from data/trait_map.json at load time. No wallet, no ownership checks.",
+  "skulrz_sample_names": [
+    "SkulRz PFP #4343",
+    "SkulRz PFP #4161",
+    "SkulRz PFP #4452",
+    "SkulRz PFP #4407",
+    "SkulRz PFP #4496",
+    "SkulRz PFP #4469",
+    "SkulRz PFP #4383",
+    "SkulRz PFP #4433"
+  ],
+  "skulrz_local_portraits": {
+    "SkulRz PFP #4343": "assets/portraits/skulrz-4343.jpg",
+    "SkulRz PFP #4161": "assets/portraits/skulrz-4161.jpg",
+    "SkulRz PFP #4452": "assets/portraits/skulrz-4452.jpg",
+    "SkulRz PFP #4407": "assets/portraits/skulrz-4407.jpg",
+    "SkulRz PFP #4496": "assets/portraits/skulrz-4496.jpg",
+    "SkulRz PFP #4469": "assets/portraits/skulrz-4469.jpg",
+    "SkulRz PFP #4383": "assets/portraits/skulrz-4383.jpg",
+    "SkulRz PFP #4433": "assets/portraits/skulrz-4433.jpg"
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "url": "http://127.0.0.1:8931/index.html",
+  "when": "2026-11-12 06:55 EST",
+  "scenes": {
+    "844x390_title": {
+      "frames": 150,
+      "renderAvg": 1.37,
+      "renderP95": 1.8,
+      "stepTotalMs": 11.2,
+      "fps": 60,
+      "slowFrames": 0
+    },
+    "844x390_1x1_fight": {
+      "frames": 150,
+      "renderAvg": 1.2,
+      "renderP95": 1.5,
+      "stepTotalMs": 26.9,
+      "fps": 60,
+      "slowFrames": 0
+    },
+    "844x390_2x2": {
+      "frames": 151,
+      "renderAvg": 1.8,
+      "renderP95": 2.4,
+      "stepTotalMs": 21.1,
+      "fps": 60,
+      "slowFrames": 0
+    },
+    "844x390_L": {
+      "frames": 150,
+      "renderAvg": 1.2,
+      "renderP95": 1.5,
+      "stepTotalMs": 17.8,
+      "fps": 60,
+      "slowFrames": 0
+    },
+    "390x844_title": {
+      "frames": 151,
+      "renderAvg": 0.31,
+      "renderP95": 0.4,
+      "stepTotalMs": 0.3,
+      "fps": 60,
+      "slowFrames": 0
+    },
+    "390x844_1x1_fight": {
+      "frames": 150,
+      "renderAvg": 1.33,
+      "renderP95": 1.9,
+      "stepTotalMs": 25.8,
+      "fps": 60,
+      "slowFrames": 0
+    },
+    "390x844_2x2": {
+      "frames": 150,
+      "renderAvg": 1.9,
+      "renderP95": 2.6,
+      "stepTotalMs": 20.2,
+      "fps": 60,
+      "slowFrames": 0
+    },
+    "740x360_title": {
+      "frames": 150,
+      "renderAvg": 0.27,
+      "renderP95": 0.4,
+      "stepTotalMs": 0.6,
+      "fps": 60,
+      "slowFrames": 0
+    },
+    "740x360_1x1_fight": {
+      "frames": 150,
+      "renderAvg": 1.17,
+      "renderP95": 1.4,
+      "stepTotalMs": 20.9,
+      "fps": 60,
+      "slowFrames": 0
+    },
+    "740x360_2x2": {
+      "frames": 150,
+      "renderAvg": 1.71,
+      "renderP95": 2.1,
+      "stepTotalMs": 17.5,
+      "fps": 60,
+      "slowFrames": 0
+    },
+    "1024x600_title": {
+      "frames": 150,
+      "renderAvg": 0.26,
+      "renderP95": 0.3,
+      "stepTotalMs": 0.5,
+      "fps": 60,
+      "slowFrames": 0
+    },
+    "1024x600_1x1_fight": {
+      "frames": 151,
+      "renderAvg": 1.26,
+      "renderP95": 1.7,
+      "stepTotalMs": 24.7,
+      "fps": 60,
+      "slowFrames": 0
+    },
+    "1024x600_2x2": {
+      "frames": 145,
+      "renderAvg": 2.63,
+      "renderP95": 2.4,
+      "stepTotalMs": 20.3,
+      "fps": 57.6,
+      "slowFrames": 1
+    },
+    "844x390-lefty_title": {
+      "frames": 151,
+      "renderAvg": 0.26,
+      "renderP95": 0.3,
+      "stepTotalMs": 0.6,
+      "fps": 60,
+      "slowFrames": 0
+    },
+    "844x390-lefty_1x1_fight": {
+      "frames": 150,
+      "renderAvg": 1.26,
+      "renderP95": 1.7,
+      "stepTotalMs": 24.9,
+      "fps": 60,
+      "slowFrames": 0
+    },
+    "844x390-lefty_2x2": {
+      "frames": 150,
+      "renderAvg": 1.75,
+      "renderP95": 2.3,
+      "stepTotalMs": 18.5,
+      "fps": 60,
+      "slowFrames": 0
+    }
+  },
+  "found": {
+    "L": {
+      "seed": 1,
+      "floor": 1,
+      "id": 6,
+      "shape": "L0"
+    },
+    "2x1": {
+      "seed": 1,
+      "floor": 1,
+      "id": 8,
+      "shape": "2x1"
+    },
+    "2x2": {
+      "seed": 1,
+      "floor": 3,
+      "id": 11,
+      "shape": "2x2"
+    }
+  },
+  "errors": []
+}

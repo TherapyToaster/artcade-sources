@@ -1,0 +1,372 @@
+{
+ "v3_four_floors_distinct": {
+  "ok": true,
+  "info": {
+   "th": [
+    "THE SKULL WALL",
+    "GLITCH GALLERY #ITIA",
+    "BLANKEY FORT",
+    "THE TOASTER CORE"
+   ],
+   "boss": [
+    "fat0",
+    "trig",
+    "blank",
+    "toasty"
+   ],
+   "mix": {
+    "1": [
+     "bomber",
+     "boss",
+     "burntend",
+     "butterblob",
+     "crumbswarm",
+     "glitchling",
+     "lurker",
+     "mini",
+     "ragetoaster",
+     "slop",
+     "staticskull",
+     "unfollow",
+     "watcher"
+    ],
+    "2": [
+     "bomber",
+     "boss",
+     "burntend",
+     "butterblob",
+     "crumbswarm",
+     "glitchling",
+     "heavy",
+     "jamjar",
+     "lurker",
+     "mini",
+     "popup",
+     "replyguy",
+     "slop",
+     "spambot",
+     "staticskull",
+     "unfollow",
+     "watcher"
+    ],
+    "3": [
+     "bomber",
+     "boss",
+     "burntend",
+     "butterblob",
+     "crumbswarm",
+     "doomscroll",
+     "heavy",
+     "jamjar",
+     "lint",
+     "lurker",
+     "mini",
+     "ragetoaster",
+     "ratiowraith",
+     "replyguy",
+     "sock",
+     "spambot",
+     "unfollow"
+    ],
+    "4": [
+     "bomber",
+     "boss",
+     "crumbswarm",
+     "doomscroll",
+     "drone",
+     "fork",
+     "glitchling",
+     "heavy",
+     "jamjar",
+     "lurker",
+     "mini",
+     "popup",
+     "ratiowraith",
+     "replyguy",
+     "sock",
+     "spambot",
+     "staticskull",
+     "watcher"
+    ]
+   },
+   "max": 4
+  }
+ },
+ "v3_sprite_set_complete": {
+  "ok": true,
+  "info": []
+ },
+ "v3_item_pool_doubled": {
+  "ok": true,
+  "info": {
+   "n": 50,
+   "relicShop": 11,
+   "bossUnlocks": [
+    "soda:fat0",
+    "steam:trig",
+    "cape:blank",
+    "goldtoast:toasty",
+    "nda:insider"
+   ],
+   "syn": 11,
+   "base": 25
+  }
+ },
+ "v3_dodge_roll_keys_mouse_iframes": {
+  "ok": true,
+  "info": {
+   "space": {
+    "on": true,
+    "hpKept": true
+   },
+   "ended": true,
+   "shift": true,
+   "rightMouse": true,
+   "hitAfterRoll": 1
+  }
+ },
+ "v3_blank_clears_bullets": {
+  "ok": true,
+  "info": {
+   "before": 30,
+   "after": [
+    0,
+    1
+   ]
+  }
+ },
+ "v3_weapon_pickup_and_ammo": {
+  "ok": true,
+  "info": {
+   "picked": {
+    "got": "toastgun",
+    "a0": 28
+   },
+   "after_firing": [
+    "toastgun",
+    22,
+    0
+   ]
+  }
+ },
+ "v3_destructible_props_debris_drops": {
+  "ok": true,
+  "info": {
+   "vendDead": true,
+   "shards": 22,
+   "coins": 6,
+   "barrelDamaged": true,
+   "dead": [
+    "vend",
+    "barrel",
+    "screen",
+    "crate"
+   ],
+   "tablePassBefore": true,
+   "tableBlocksAfter": true,
+   "sgridOpen": true
+  }
+ },
+ "v3_alarm_lights_and_enemy_callouts": {
+  "ok": true,
+  "info": {
+   "on": true,
+   "off": 0,
+   "said": "ACTUALLY...",
+   "renderErr": null
+  }
+ },
+ "v3_perk_pick_between_floors": {
+  "ok": true,
+  "info": {
+   "overlay": [
+    true,
+    3,
+    "perk"
+   ],
+   "afterClick": [
+    "play",
+    2,
+    1,
+    1
+   ],
+   "afterKey3": [
+    "play",
+    3,
+    2
+   ]
+  }
+ },
+ "v3_boss_patterns_and_unlocks": {
+  "ok": true,
+  "info": {
+   "out": {
+    "trig": {
+     "states": [
+      "intro",
+      "idle",
+      "spiral",
+      "dash",
+      "stun",
+      "tantrum",
+      "shotgun",
+      "meltdown"
+     ],
+     "maxBullets": 81,
+     "dead": true,
+     "kills": 1
+    },
+    "blank": {
+     "states": [
+      "intro",
+      "idle",
+      "wrap",
+      "smother",
+      "stun",
+      "nap",
+      "sweep",
+      "helix"
+     ],
+     "maxBullets": 68,
+     "dead": true,
+     "kills": 1
+    },
+    "toasty": {
+     "states": [
+      "intro",
+      "idle",
+      "lever",
+      "stun",
+      "pop",
+      "heat",
+      "crumbs",
+      "golden"
+     ],
+     "maxBullets": 69,
+     "dead": true,
+     "kills": 1
+    },
+    "insider": {
+     "states": [
+      "intro",
+      "idle",
+      "spam",
+      "scan",
+      "wall",
+      "ping",
+      "lockdown"
+     ],
+     "maxBullets": 85,
+     "dead": true,
+     "kills": 1
+    }
+   },
+   "relics": [
+    "steam",
+    "cape",
+    "goldtoast",
+    "nda"
+   ],
+   "skins": [
+    "classic",
+    "mono"
+   ],
+   "err": null
+  }
+ },
+ "v3_secret_insider_portal_roundtrip": {
+  "ok": true,
+  "info": {
+   "ok1": true,
+   "seed": 1,
+   "returned": true,
+   "hiddenOnMap": 1,
+   "validate": 0
+  }
+ },
+ "v3_hub_new_npcs_shops_persist": {
+  "ok": true,
+  "info": {
+   "titles": [
+    "LINT LOUISE, THE TAILOR",
+    "THE CHALLENGE BOARD",
+    "THE CURATOR"
+   ],
+   "hub": {
+    "npcs": [
+     "smith",
+     "tailor",
+     "curator",
+     "wizard",
+     "cat",
+     "board"
+    ],
+    "buildingTiles": 20
+   },
+   "save": {
+    "gold": 160,
+    "own": [
+     "classic",
+     "burnt"
+    ],
+    "skins": {
+     "toasty": "burnt"
+    },
+    "chal": [
+     "turbo"
+    ]
+   },
+   "run": {
+    "chal": [
+     "turbo"
+    ],
+    "skin": "burnt"
+   },
+   "holderPlaceholder": true,
+   "curator": "TROPHIES: 4 / 5 BOSSES \u00b7 CRYPT CLEARS: 0 \u00b7 CHALLENGE WINS: 0??? (BOSS)NOT YET DE"
+  }
+ },
+ "v3_settings_crt_lefty": {
+  "ok": true,
+  "info": {
+   "crt": true,
+   "lefty": 1
+  }
+ },
+ "v3_touch_roll_blank": {
+  "ok": true,
+  "info": {
+   "roll": true,
+   "blanksLeft": 1,
+   "moved": 40.8,
+   "sides": {
+    "jl": 17.953125,
+    "jr": 710.03125,
+    "roll": 742.03125
+   }
+  }
+ },
+ "v3_touch_roll_blank_lefty": {
+  "ok": true,
+  "info": {
+   "roll": true,
+   "blanksLeft": 1,
+   "moved": 38.1,
+   "sides": {
+    "jl": 710.03125,
+    "jr": 17.953125,
+    "roll": 49.953125
+   }
+  }
+ },
+ "v3_no_console_errors": {
+  "ok": true,
+  "info": []
+ },
+ "_meta": {
+  "url": "http://127.0.0.1:8931/index.html",
+  "seconds": 40.7,
+  "passed": 16,
+  "total": 16
+ }
+}

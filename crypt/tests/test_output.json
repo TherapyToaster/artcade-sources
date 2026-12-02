@@ -1,0 +1,494 @@
+{
+ "gen_400_floors_valid": {
+  "ok": true,
+  "info": {
+   "bad": [],
+   "f1": {
+    "min": 8,
+    "max": 10,
+    "avg": 8.94
+   },
+   "f2": {
+    "min": 10,
+    "max": 12,
+    "avg": 10.95
+   },
+   "f3": {
+    "min": 10,
+    "max": 12,
+    "avg": 10.97
+   },
+   "f4": {
+    "min": 10,
+    "max": 12,
+    "avg": 11.1
+   },
+   "secrets": 400,
+   "maxTries": 6,
+   "bossDist": {
+    "min": 3,
+    "max": 9,
+    "avg": 4.3
+   },
+   "determinism": true
+  }
+ },
+ "gen_room_counts": {
+  "ok": true,
+  "info": {
+   "f1": {
+    "min": 8,
+    "max": 10,
+    "avg": 8.94
+   },
+   "f2": {
+    "min": 10,
+    "max": 12,
+    "avg": 10.95
+   },
+   "f3": {
+    "min": 10,
+    "max": 12,
+    "avg": 10.97
+   },
+   "f4": {
+    "min": 10,
+    "max": 12,
+    "avg": 11.1
+   }
+  }
+ },
+ "gen_boss_far_from_start": {
+  "ok": true,
+  "info": {
+   "min": 3,
+   "max": 9,
+   "avg": 4.3
+  }
+ },
+ "gen_deterministic_per_seed": {
+  "ok": true,
+  "info": null
+ },
+ "gen_secret_room_most_floors": {
+  "ok": true,
+  "info": {
+   "floors_with_secret": 400,
+   "of": 400
+  }
+ },
+ "live_rooms_connected_boss_reachable": {
+  "ok": true,
+  "info": {
+   "reached": 10,
+   "main": 10,
+   "bossReached": true,
+   "back": true
+  }
+ },
+ "desktop_wasd_arrows_mouse": {
+  "ok": true,
+  "info": {
+   "moved": 30.279512929265195,
+   "arrowShots": 2,
+   "mouseShotsRight": 2
+  }
+ },
+ "bot_full_run_toasty": {
+  "ok": true,
+  "info": {
+   "rooms_visited": 32,
+   "bosses": [
+    "blank",
+    "fat0",
+    "toasty",
+    "trig"
+   ],
+   "perks": 3,
+   "rolls": 35,
+   "unlocked": [
+    "hover",
+    "soda",
+    "steam",
+    "cape",
+    "goldtoast"
+   ],
+   "kinds": [
+    "arcade",
+    "boss",
+    "curse",
+    "miniboss",
+    "normal",
+    "secret",
+    "shop",
+    "start",
+    "treasure"
+   ],
+   "banked": 75,
+   "soda_unlocked": true,
+   "title": "YOU BEAT THE CRYPT"
+  }
+ },
+ "death_or_clear_to_hub_to_new_run": {
+  "ok": true,
+  "info": {
+   "hub": "hub",
+   "select": true,
+   "newRun": [
+    "play",
+    1,
+    2
+   ]
+  }
+ },
+ "bot_full_run_butter": {
+  "ok": true,
+  "info": {
+   "rooms_visited": 37,
+   "bosses": [
+    "blank",
+    "fat0",
+    "toasty",
+    "trig"
+   ],
+   "perks": 3,
+   "rolls": 59,
+   "unlocked": [
+    "hover",
+    "soda",
+    "steam",
+    "cape",
+    "goldtoast"
+   ],
+   "kinds": [
+    "arcade",
+    "boss",
+    "challenge",
+    "miniboss",
+    "normal",
+    "secret",
+    "shop",
+    "shrine",
+    "start",
+    "treasure"
+   ],
+   "banked": 149,
+   "soda_unlocked": true,
+   "title": "YOU BEAT THE CRYPT"
+  }
+ },
+ "bot_full_run_glitch": {
+  "ok": true,
+  "info": {
+   "rooms_visited": 39,
+   "bosses": [
+    "blank",
+    "fat0",
+    "insider",
+    "toasty",
+    "trig"
+   ],
+   "perks": 3,
+   "rolls": 37,
+   "unlocked": [
+    "hover",
+    "soda",
+    "steam",
+    "cape",
+    "nda",
+    "goldtoast"
+   ],
+   "kinds": [
+    "arcade",
+    "boss",
+    "challenge",
+    "curse",
+    "miniboss",
+    "normal",
+    "secret",
+    "shop",
+    "start",
+    "treasure"
+   ],
+   "banked": 163,
+   "soda_unlocked": true,
+   "title": "YOU BEAT THE CRYPT"
+  }
+ },
+ "death_banks_75_percent": {
+  "ok": true,
+  "info": {
+   "mode": "over",
+   "gold": 30,
+   "deaths": 1
+  }
+ },
+ "hub_npcs_open_by_walking_in": {
+  "ok": true,
+  "info": [
+   "BRICK THE TOASTMASTER",
+   "THE STONE PLACE WIZARD",
+   "THE OFFICE CAT"
+  ]
+ },
+ "save_load_meta_progress": {
+  "ok": true,
+  "info": {
+   "saved": {
+    "g": 270,
+    "up": {
+     "hp": 2,
+     "dmg": 1,
+     "purse": 1,
+     "luck": 0
+    },
+    "rel": [
+     "halo"
+    ],
+    "h": [
+     "toasty",
+     "butter",
+     "glitch",
+     "pyrite"
+    ]
+   },
+   "run_applies": {
+    "maxhp": 10,
+    "dmg": 4,
+    "gold": 5,
+    "pool": true
+   }
+  }
+ },
+ "upgrades_apply_to_new_run": {
+  "ok": true,
+  "info": {
+   "maxhp": 10,
+   "dmg": 4,
+   "gold": 5,
+   "pool": true
+  }
+ },
+ "corrupt_save_falls_back_cleanly": {
+  "ok": true,
+  "info": {
+   "gold": 0,
+   "heroes": [
+    "toasty",
+    "butter",
+    "glitch"
+   ],
+   "mode": "title"
+  }
+ },
+ "music_unique_per_floor": {
+  "ok": true,
+  "info": {
+   "seeds_ok": 50,
+   "of": 50
+  }
+ },
+ "touch_layout_844x390": {
+  "ok": true,
+  "info": {
+   "overlaps": [],
+   "on_screen": true,
+   "sticks_over_room": []
+  }
+ },
+ "touch_controls_move_aim_tap_hold_auto": {
+  "ok": true,
+  "info": {
+   "moved": 39.5,
+   "aimShotsUp": 1,
+   "tapShots": 1,
+   "holdShotsTotal": 6,
+   "autoFire": 1,
+   "mapBtn": true,
+   "pause": "pause"
+  }
+ },
+ "touch_layout_740x360": {
+  "ok": true,
+  "info": {
+   "overlaps": [],
+   "on_screen": true,
+   "sticks_over_room": []
+  }
+ },
+ "touch_layout_915x412": {
+  "ok": true,
+  "info": {
+   "overlaps": [],
+   "on_screen": true,
+   "sticks_over_room": []
+  }
+ },
+ "touch_layout_667x375": {
+  "ok": true,
+  "info": {
+   "overlaps": [],
+   "on_screen": true,
+   "sticks_over_room": [
+    "room/jl",
+    "room/jr"
+   ]
+  }
+ },
+ "touch_layout_932x430": {
+  "ok": true,
+  "info": {
+   "overlaps": [],
+   "on_screen": true,
+   "sticks_over_room": []
+  }
+ },
+ "touch_layout_1024x600": {
+  "ok": true,
+  "info": {
+   "overlaps": [],
+   "on_screen": true,
+   "sticks_over_room": [
+    "room/jl",
+    "room/jr"
+   ]
+  }
+ },
+ "touch_layout_390x844": {
+  "ok": true,
+  "info": {
+   "overlaps": [],
+   "on_screen": true,
+   "sticks_over_room": []
+  }
+ },
+ "touch_layout_844x390_lefty": {
+  "ok": true,
+  "info": {
+   "overlaps": [],
+   "on_screen": true,
+   "sticks_over_room": []
+  }
+ },
+ "touch_layout_740x360_lefty": {
+  "ok": true,
+  "info": {
+   "overlaps": [],
+   "on_screen": true,
+   "sticks_over_room": []
+  }
+ },
+ "touch_layout_390x844_lefty": {
+  "ok": true,
+  "info": {
+   "overlaps": [],
+   "on_screen": true,
+   "sticks_over_room": []
+  }
+ },
+ "visual_hd_sprite_set": {
+  "ok": true,
+  "info": {
+   "hdCount": 433,
+   "heroes": true,
+   "boss": true,
+   "items": true,
+   "enemies": true
+  }
+ },
+ "visual_gameplay_frame_rich_and_lit": {
+  "ok": true,
+  "info": {
+   "colors": 343,
+   "avgLum": 17.8,
+   "center": 33,
+   "edge": 14.6
+  }
+ },
+ "visual_juice_fx_fire": {
+  "ok": true,
+  "info": {
+   "kinds": [
+    "casing",
+    "debris",
+    "fog",
+    "mote",
+    "muzzle",
+    "num",
+    "pop",
+    "ring",
+    "smoke",
+    "spark",
+    "trail"
+   ],
+   "doorT": 1,
+   "cleared": true
+  }
+ },
+ "visual_no_render_exceptions": {
+  "ok": true,
+  "info": null
+ },
+ "_perf": {
+  "room_fight": {
+   "frames": 181,
+   "cpuAvg": 4.3,
+   "cpuP95": 11.2,
+   "cpuMax": 15.8,
+   "intervalAvg": 16.67,
+   "fps": 60
+  },
+  "boss_fight": {
+   "frames": 181,
+   "cpuAvg": 5.63,
+   "cpuP95": 12.2,
+   "cpuMax": 21.2,
+   "intervalAvg": 16.67,
+   "fps": 60
+  },
+  "hub": {
+   "frames": 151,
+   "cpuAvg": 3.17,
+   "cpuP95": 6.2,
+   "cpuMax": 16.8,
+   "intervalAvg": 16.67,
+   "fps": 60
+  }
+ },
+ "perf_844x390_60fps": {
+  "ok": true,
+  "info": {
+   "room": [
+    60,
+    4.3,
+    11.2
+   ],
+   "boss": [
+    60,
+    5.63,
+    12.2
+   ],
+   "hub": [
+    60,
+    3.17,
+    6.2
+   ]
+  }
+ },
+ "build_size_under_1_5MB": {
+  "ok": true,
+  "info": {
+   "bytes": 726901
+  }
+ },
+ "no_console_errors": {
+  "ok": true,
+  "info": []
+ },
+ "_meta": {
+  "url": "http://127.0.0.1:8931/index.html",
+  "seconds": 282.8,
+  "passed": 35,
+  "total": 35
+ }
+}

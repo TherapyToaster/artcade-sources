@@ -1,0 +1,56 @@
+{
+  "tiles": {
+    "file": "tiles.png",
+    "tw": 32,
+    "th": 32,
+    "types": [
+      "bone",
+      "ember",
+      "crumb",
+      "butter",
+      "jam",
+      "spark",
+      "wild"
+    ],
+    "frames": 4,
+    "locked_col": 4
+  },
+  "enemies": {
+    "file": "enemies.png",
+    "tw": 64,
+    "th": 64,
+    "kinds": [
+      "crust_gremlin",
+      "butter_slime",
+      "fork_ghoul",
+      "burnt_bagel_bat",
+      "cord_snake",
+      "chrome_screamer",
+      "hive_skull"
+    ],
+    "frames": [
+      "idle0",
+      "idle1",
+      "idle2",
+      "idle3",
+      "hit",
+      "death"
+    ]
+  },
+  "icons": {
+    "file": "icons.png",
+    "tw": 32,
+    "th": 32,
+    "names": [
+      "oven_mitt",
+      "popup_spring",
+      "rusty_coil",
+      "bread_tie",
+      "golden_toast",
+      "flash_toast",
+      "bone_rattle",
+      "grave_shuffle",
+      "ice_shard"
+    ]
+  }
+}

@@ -1,0 +1,272 @@
+{
+  "R": {
+    "1280x800_crypt_once": {
+      "ok": true,
+      "info": {
+        "nCrypt": 1,
+        "titles": [
+          "Mr. Toasty's Crypt"
+        ]
+      }
+    },
+    "1280x800_below_skullz": {
+      "ok": true,
+      "info": {
+        "nCrypt": 1,
+        "nSkullz": 1,
+        "cryptVisible": true,
+        "skullzVisible": true,
+        "titles": [
+          "Mr. Toasty's Crypt"
+        ],
+        "order": [
+          "skullz",
+          "crypt",
+          "ns",
+          "grid"
+        ],
+        "cryptAfterSkullz": true,
+        "overlay": false,
+        "iframeSrc": null,
+        "closeBtn": false,
+        "newTab": false
+      }
+    },
+    "1280x800_overlay_opens": {
+      "ok": true,
+      "info": {
+        "nCrypt": 1,
+        "nSkullz": 1,
+        "cryptVisible": true,
+        "skullzVisible": true,
+        "titles": [
+          "Mr. Toasty's Crypt"
+        ],
+        "order": [
+          "skullz",
+          "crypt",
+          "ns",
+          "grid"
+        ],
+        "cryptAfterSkullz": true,
+        "overlay": true,
+        "iframeSrc": "https://therapytoaster.github.io/tt-live/crypt/",
+        "closeBtn": true,
+        "newTab": true
+      }
+    },
+    "1280x800_overlay_closes": {
+      "ok": true,
+      "info": {
+        "gone": true
+      }
+    },
+    "1280x800_no_console_errors": {
+      "ok": true,
+      "info": {
+        "all": [],
+        "ours": []
+      }
+    },
+    "844x390_crypt_once": {
+      "ok": true,
+      "info": {
+        "nCrypt": 1,
+        "titles": [
+          "Mr. Toasty's Crypt"
+        ]
+      }
+    },
+    "844x390_below_skullz": {
+      "ok": true,
+      "info": {
+        "nCrypt": 1,
+        "nSkullz": 1,
+        "cryptVisible": true,
+        "skullzVisible": true,
+        "titles": [
+          "Mr. Toasty's Crypt"
+        ],
+        "order": [
+          "skullz",
+          "crypt",
+          "ns",
+          "grid"
+        ],
+        "cryptAfterSkullz": true,
+        "overlay": false,
+        "iframeSrc": null,
+        "closeBtn": false,
+        "newTab": false
+      }
+    },
+    "844x390_no_console_errors": {
+      "ok": true,
+      "info": {
+        "all": [],
+        "ours": []
+      }
+    },
+    "390x844_crypt_once": {
+      "ok": true,
+      "info": {
+        "nCrypt": 1,
+        "titles": [
+          "Mr. Toasty's Crypt"
+        ]
+      }
+    },
+    "390x844_below_skullz": {
+      "ok": true,
+      "info": {
+        "nCrypt": 1,
+        "nSkullz": 1,
+        "cryptVisible": true,
+        "skullzVisible": true,
+        "titles": [
+          "Mr. Toasty's Crypt"
+        ],
+        "order": [
+          "skullz",
+          "crypt",
+          "ns",
+          "grid"
+        ],
+        "cryptAfterSkullz": true,
+        "overlay": false,
+        "iframeSrc": null,
+        "closeBtn": false,
+        "newTab": false
+      }
+    },
+    "390x844_overlay_opens": {
+      "ok": true,
+      "info": {
+        "nCrypt": 1,
+        "nSkullz": 1,
+        "cryptVisible": true,
+        "skullzVisible": true,
+        "titles": [
+          "Mr. Toasty's Crypt"
+        ],
+        "order": [
+          "skullz",
+          "crypt",
+          "ns",
+          "grid"
+        ],
+        "cryptAfterSkullz": true,
+        "overlay": true,
+        "iframeSrc": "https://therapytoaster.github.io/tt-live/crypt/",
+        "closeBtn": true,
+        "newTab": true
+      }
+    },
+    "390x844_overlay_closes": {
+      "ok": true,
+      "info": {
+        "gone": true
+      }
+    },
+    "390x844_no_console_errors": {
+      "ok": true,
+      "info": {
+        "all": [],
+        "ours": []
+      }
+    },
+    "740x360_crypt_once": {
+      "ok": true,
+      "info": {
+        "nCrypt": 1,
+        "titles": [
+          "Mr. Toasty's Crypt"
+        ]
+      }
+    },
+    "740x360_below_skullz": {
+      "ok": true,
+      "info": {
+        "nCrypt": 1,
+        "nSkullz": 1,
+        "cryptVisible": true,
+        "skullzVisible": true,
+        "titles": [
+          "Mr. Toasty's Crypt"
+        ],
+        "order": [
+          "skullz",
+          "crypt",
+          "ns",
+          "grid"
+        ],
+        "cryptAfterSkullz": true,
+        "overlay": false,
+        "iframeSrc": null,
+        "closeBtn": false,
+        "newTab": false
+      }
+    },
+    "740x360_no_console_errors": {
+      "ok": true,
+      "info": {
+        "all": [],
+        "ours": []
+      }
+    },
+    "delay_crypt_once": {
+      "ok": true,
+      "info": {
+        "nCrypt": 1,
+        "nSkullz": 1,
+        "cryptVisible": true,
+        "skullzVisible": true,
+        "titles": [
+          "Mr. Toasty's Crypt"
+        ],
+        "order": [
+          "skullz",
+          "crypt",
+          "ns",
+          "grid"
+        ],
+        "cryptAfterSkullz": true,
+        "overlay": false,
+        "iframeSrc": null,
+        "closeBtn": false,
+        "newTab": false
+      }
+    },
+    "delay_order_skullz_then_crypt": {
+      "ok": true,
+      "info": {
+        "nCrypt": 1,
+        "nSkullz": 1,
+        "cryptVisible": true,
+        "skullzVisible": true,
+        "titles": [
+          "Mr. Toasty's Crypt"
+        ],
+        "order": [
+          "skullz",
+          "crypt",
+          "ns",
+          "grid"
+        ],
+        "cryptAfterSkullz": true,
+        "overlay": false,
+        "iframeSrc": null,
+        "closeBtn": false,
+        "newTab": false
+      }
+    },
+    "delay_no_console_errors": {
+      "ok": true,
+      "info": {
+        "all": [],
+        "ours": []
+      }
+    }
+  },
+  "ERRS": []
+}

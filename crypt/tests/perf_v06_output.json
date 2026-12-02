@@ -1,0 +1,150 @@
+{
+  "844x390": {
+    "scenes": {
+      "title": {
+        "frames": 241,
+        "cpuAvg": 1.4,
+        "cpuP95": 2,
+        "cpuMax": 4.1,
+        "intervalAvg": 16.67,
+        "fps": 60
+      },
+      "art_room_fight": {
+        "frames": 241,
+        "cpuAvg": 2.31,
+        "cpuP95": 3.3,
+        "cpuMax": 4.4,
+        "intervalAvg": 16.67,
+        "fps": 60
+      },
+      "explosion_spam": {
+        "frames": 210,
+        "cpuAvg": 3.34,
+        "cpuP95": 4.5,
+        "cpuMax": 7.9,
+        "intervalAvg": 16.67,
+        "fps": 60
+      },
+      "hub": {
+        "frames": 179,
+        "cpuAvg": 2.27,
+        "cpuP95": 3,
+        "cpuMax": 5.7,
+        "intervalAvg": 16.76,
+        "fps": 59.7
+      }
+    },
+    "errors": []
+  },
+  "390x844": {
+    "scenes": {
+      "title": {
+        "frames": 241,
+        "cpuAvg": 1.32,
+        "cpuP95": 2,
+        "cpuMax": 2.4,
+        "intervalAvg": 16.67,
+        "fps": 60
+      },
+      "art_room_fight": {
+        "frames": 241,
+        "cpuAvg": 2.88,
+        "cpuP95": 4.1,
+        "cpuMax": 6.1,
+        "intervalAvg": 16.67,
+        "fps": 60
+      },
+      "explosion_spam": {
+        "frames": 210,
+        "cpuAvg": 3.58,
+        "cpuP95": 4.9,
+        "cpuMax": 7.7,
+        "intervalAvg": 16.67,
+        "fps": 60
+      },
+      "hub": {
+        "frames": 180,
+        "cpuAvg": 2.53,
+        "cpuP95": 3.4,
+        "cpuMax": 7.2,
+        "intervalAvg": 16.67,
+        "fps": 60
+      }
+    },
+    "errors": []
+  },
+  "740x360": {
+    "scenes": {
+      "title": {
+        "frames": 240,
+        "cpuAvg": 1.51,
+        "cpuP95": 2.7,
+        "cpuMax": 3.4,
+        "intervalAvg": 16.67,
+        "fps": 60
+      },
+      "art_room_fight": {
+        "frames": 240,
+        "cpuAvg": 3.14,
+        "cpuP95": 4.3,
+        "cpuMax": 5.9,
+        "intervalAvg": 16.74,
+        "fps": 59.8
+      },
+      "explosion_spam": {
+        "frames": 210,
+        "cpuAvg": 4.03,
+        "cpuP95": 5.2,
+        "cpuMax": 9,
+        "intervalAvg": 16.67,
+        "fps": 60
+      },
+      "hub": {
+        "frames": 180,
+        "cpuAvg": 2.71,
+        "cpuP95": 3.5,
+        "cpuMax": 5.4,
+        "intervalAvg": 16.67,
+        "fps": 60
+      }
+    },
+    "errors": []
+  },
+  "1024x600": {
+    "scenes": {
+      "title": {
+        "frames": 240,
+        "cpuAvg": 1.4,
+        "cpuP95": 1.9,
+        "cpuMax": 2.3,
+        "intervalAvg": 16.67,
+        "fps": 60
+      },
+      "art_room_fight": {
+        "frames": 235,
+        "cpuAvg": 3.28,
+        "cpuP95": 4.1,
+        "cpuMax": 115.3,
+        "intervalAvg": 17.09,
+        "fps": 58.5
+      },
+      "explosion_spam": {
+        "frames": 210,
+        "cpuAvg": 3.32,
+        "cpuP95": 4.2,
+        "cpuMax": 5.2,
+        "intervalAvg": 16.67,
+        "fps": 60
+      },
+      "hub": {
+        "frames": 180,
+        "cpuAvg": 2.22,
+        "cpuP95": 2.7,
+        "cpuMax": 3.5,
+        "intervalAvg": 16.67,
+        "fps": 60
+      }
+    },
+    "errors": []
+  }
+}

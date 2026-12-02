@@ -1,0 +1,461 @@
+{
+  "notes": {
+    "f2p": "Rarer traits change playstyle, never raw power. Rarity Rank is a badge only. Stats stay in a tight band.",
+    "skulrz": "Body = base HP and damage, plus a class passive on some bodies. Head = starting spell. Eye = board passive. Elements = tile affinity (SkulRth=Bone, SkulEctric=Spark). Hand, or else Accessories, = starting item. Background and Clothes = cosmetic. Rarity Rank = badge only. Unknown values fall back to a deterministic hash bucket."
+  },
+  "spells": {
+    "flash_toast": {
+      "id": "flash_toast",
+      "name": "Flash Toast",
+      "cost": {
+        "ember": 4
+      },
+      "desc": "A white-hot pop of toast-light. Deal 4 damage to every enemy in a lane and scramble their next action."
+    },
+    "bone_rattle": {
+      "id": "bone_rattle",
+      "name": "Bone Rattle",
+      "cost": {
+        "bone": 4
+      },
+      "desc": "Shake the marrow. 3 bone hits on one target, 1 hit on every other enemy."
+    },
+    "grave_shuffle": {
+      "id": "grave_shuffle",
+      "name": "Grave Shuffle",
+      "cost": {
+        "jam": 3
+      },
+      "desc": "Permute the whole board. New matches fire as a cascade. Heal 2."
+    },
+    "ice_shard": {
+      "id": "ice_shard",
+      "name": "Ice Shard",
+      "cost": {
+        "jam": 3
+      },
+      "desc": "A quartz-cold sliver. Stun every enemy in a chosen lane, cancelling their next action."
+    }
+  },
+  "items": {
+    "oven_mitt": {
+      "id": "oven_mitt",
+      "name": "Oven Mitt",
+      "charges": 1,
+      "desc": "Slip it on. Block the next hit that would reach you."
+    },
+    "popup_spring": {
+      "id": "popup_spring",
+      "name": "Pop-Up Spring",
+      "charges": 1,
+      "desc": "Reroll every tile in a chosen row."
+    },
+    "rusty_coil": {
+      "id": "rusty_coil",
+      "name": "Rusty Coil",
+      "charges": 1,
+      "desc": "For the rest of this room, Ember matches apply Burn (2 damage at the start of that enemy's next turn)."
+    },
+    "bread_tie": {
+      "id": "bread_tie",
+      "name": "Bread Tie",
+      "charges": 1,
+      "desc": "Lock a tile in place. It will not slide, but it can still match."
+    },
+    "golden_toast": {
+      "id": "golden_toast",
+      "name": "Golden Toast",
+      "charges": 1,
+      "desc": "If you fall, revive once at half health. Consumed on use."
+    }
+  },
+  "passives": {
+    "mirror_shell": {
+      "id": "mirror_shell",
+      "name": "Mirror Shell",
+      "desc": "Enter each room with a barrier in the middle lane."
+    },
+    "core_charge": {
+      "id": "core_charge",
+      "name": "Core Charge",
+      "desc": "Every match grants +1 extra mana of its color."
+    },
+    "overclock": {
+      "id": "overclock",
+      "name": "Overclock",
+      "desc": "Ember hits deal +1 damage. Crumb heals 1 less (minimum 1)."
+    },
+    "phase_step": {
+      "id": "phase_step",
+      "name": "Phase Step",
+      "desc": "Spark matches grant +1 additional move."
+    },
+    "requiem": {
+      "id": "requiem",
+      "name": "Requiem",
+      "desc": "Crumb heals +1. While below half health, a Crumb match also places 1 barrier in a chosen lane."
+    },
+    "ooze": {
+      "id": "ooze",
+      "name": "Toxic Ooze",
+      "desc": "Bone and Ember hits apply 1 Poison (ticks at the start of that enemy's turn, stacks to 3)."
+    },
+    "matrix_bleed": {
+      "id": "matrix_bleed",
+      "name": "Matrix Bleed",
+      "desc": "A wild skull tile spawns on the board at the start of each turn."
+    },
+    "neon_rift": {
+      "id": "neon_rift",
+      "name": "Neon Rift",
+      "desc": "After a match clears, one adjacent tile shifts into that match's color."
+    },
+    "redline": {
+      "id": "redline",
+      "name": "Redline",
+      "desc": "The first Ember match each turn grants +1 move."
+    },
+    "reactor_leak": {
+      "id": "reactor_leak",
+      "name": "Reactor Leak",
+      "desc": "At the start of each turn, one preview tile melts into Ember."
+    },
+    "wild_drip": {
+      "id": "wild_drip",
+      "name": "Wild Drip",
+      "desc": "At the start of each turn, a random board tile may become wild."
+    },
+    "ember_step": {
+      "id": "ember_step",
+      "name": "Ember Step",
+      "desc": "The first Ember match each turn grants +1 move."
+    },
+    "focus_lens": {
+      "id": "focus_lens",
+      "name": "Focus Lens",
+      "desc": "The first match each turn grants +1 extra mana."
+    },
+    "cascade_hum": {
+      "id": "cascade_hum",
+      "name": "Cascade Hum",
+      "desc": "Cascade matches (after the first wave) deal +1 damage or heal +1."
+    },
+    "sticky_jam": {
+      "id": "sticky_jam",
+      "name": "Sticky Jam",
+      "desc": "Jam stuns also deal 1 damage."
+    },
+    "spark_line": {
+      "id": "spark_line",
+      "name": "Spark Line",
+      "desc": "Spark matches of 5 or more grant +1 additional move."
+    },
+    "crumb_guard": {
+      "id": "crumb_guard",
+      "name": "Crumb Guard",
+      "desc": "Crumb matches of 5 or more also place 1 barrier in a chosen lane."
+    },
+    "bone_affinity": {
+      "id": "bone_affinity",
+      "name": "SkulRth",
+      "desc": "Bone tiles spawn more often. Bone matches grant +1 mana."
+    },
+    "spark_affinity": {
+      "id": "spark_affinity",
+      "name": "SkulEctric",
+      "desc": "Spark tiles spawn more often. Spark matches grant +1 mana."
+    }
+  },
+  "skulrz": {
+    "body": {
+      "Black": {
+        "className": "Shadow Frame",
+        "hp": 22,
+        "atk": 2
+      },
+      "Blue": {
+        "className": "Cobalt Frame",
+        "hp": 21,
+        "atk": 2
+      },
+      "Brown": {
+        "className": "Crust Frame",
+        "hp": 22,
+        "atk": 2
+      },
+      "Charcoal": {
+        "className": "Ash Frame",
+        "hp": 23,
+        "atk": 1
+      },
+      "Cheetah Skin": {
+        "className": "Sprint Frame",
+        "hp": 19,
+        "atk": 2
+      },
+      "Chrome Bot": {
+        "className": "Plated Frame",
+        "hp": 22,
+        "atk": 2
+      },
+      "Cracked": {
+        "className": "Fault Frame",
+        "hp": 20,
+        "atk": 2
+      },
+      "Diamond": {
+        "className": "Facet Frame",
+        "hp": 21,
+        "atk": 2
+      },
+      "Dirty Sprite": {
+        "className": "Fizz Frame",
+        "hp": 20,
+        "atk": 2
+      },
+      "Galaxy": {
+        "className": "Orbit Frame",
+        "hp": 21,
+        "atk": 2
+      },
+      "Ghost": {
+        "className": "Veil Frame",
+        "hp": 20,
+        "atk": 2
+      },
+      "Gold": {
+        "className": "Gilt Frame",
+        "hp": 21,
+        "atk": 2
+      },
+      "Green": {
+        "className": "Rind Frame",
+        "hp": 21,
+        "atk": 2
+      },
+      "Ice": {
+        "className": "Frost Frame",
+        "hp": 22,
+        "atk": 2
+      },
+      "Leaf": {
+        "className": "Frond Frame",
+        "hp": 21,
+        "atk": 2
+      },
+      "Leopard skin": {
+        "className": "Dash Frame",
+        "hp": 19,
+        "atk": 2
+      },
+      "Magma": {
+        "className": "Kiln Frame",
+        "hp": 20,
+        "atk": 3
+      },
+      "Meat": {
+        "className": "Marrow Frame",
+        "hp": 23,
+        "atk": 1
+      },
+      "Mustard": {
+        "className": "Relish Frame",
+        "hp": 21,
+        "atk": 2
+      },
+      "Orange": {
+        "className": "Rind Frame",
+        "hp": 21,
+        "atk": 2
+      },
+      "Phantom": {
+        "className": "Echo Frame",
+        "hp": 20,
+        "atk": 2
+      },
+      "Pink": {
+        "className": "Bloom Frame",
+        "hp": 21,
+        "atk": 2
+      },
+      "Rainbow": {
+        "className": "Prism Frame",
+        "hp": 21,
+        "atk": 2
+      },
+      "Red": {
+        "className": "Flare Frame",
+        "hp": 20,
+        "atk": 3
+      },
+      "White": {
+        "className": "Chalk Frame",
+        "hp": 21,
+        "atk": 2
+      },
+      "Zomby": {
+        "className": "Stitch Frame",
+        "hp": 23,
+        "atk": 1
+      }
+    },
+    "body_buckets": [
+      {
+        "className": "Sturdy Frame",
+        "hp": 23,
+        "atk": 1
+      },
+      {
+        "className": "Balanced Frame",
+        "hp": 21,
+        "atk": 2
+      },
+      {
+        "className": "Swift Frame",
+        "hp": 19,
+        "atk": 2
+      },
+      {
+        "className": "Fierce Frame",
+        "hp": 20,
+        "atk": 3
+      },
+      {
+        "className": "Mystic Frame",
+        "hp": 22,
+        "atk": 2
+      }
+    ],
+    "head": {
+      "Flash": "flash_toast",
+      "Flamer": "flash_toast",
+      "Magma": "flash_toast",
+      "Gold": "flash_toast",
+      "Chrome Bot": "flash_toast",
+      "Fire": "flash_toast",
+      "IronSkulR": "bone_rattle",
+      "Pixel IronSkulR": "bone_rattle",
+      "Bulletproof": "bone_rattle",
+      "Cracked": "bone_rattle",
+      "Charcoal": "bone_rattle",
+      "BatSkulR)": "bone_rattle",
+      "Meat": "bone_rattle",
+      "Cap": "bone_rattle",
+      "Ghost": "grave_shuffle",
+      "Phantom": "grave_shuffle",
+      "Galaxy": "grave_shuffle",
+      "Liquid Glitch": "grave_shuffle",
+      "Glitch": "grave_shuffle",
+      "Sky": "grave_shuffle",
+      "Star9 Pix": "grave_shuffle",
+      "Riderz": "grave_shuffle",
+      "Ice Cold": "ice_shard",
+      "Diamond": "ice_shard",
+      "Blue": "ice_shard",
+      "FishBowl Lean": "ice_shard",
+      "Mandala": "ice_shard"
+    },
+    "head_buckets": [
+      "flash_toast",
+      "bone_rattle",
+      "grave_shuffle",
+      "ice_shard"
+    ],
+    "eye": {
+      "Electric": "neon_rift",
+      "Eruption": "redline",
+      "Red": "ember_step",
+      "Galaxy": "matrix_bleed",
+      "3D": "wild_drip",
+      "Solana vipers": "wild_drip",
+      "Black shades": "focus_lens",
+      "Ski": "focus_lens",
+      "Swimmer": "focus_lens",
+      "Vipers": "focus_lens",
+      "Marble": "crumb_guard",
+      "Mint": "crumb_guard",
+      "Lime": "cascade_hum",
+      "Green": "cascade_hum",
+      "Pink": "sticky_jam",
+      "Purple": "sticky_jam",
+      "Blue fade": "spark_line",
+      "Yellow": "spark_line",
+      "White": "focus_lens",
+      "Black": "focus_lens",
+      "Orange": "reactor_leak",
+      "Eyerrow": "cascade_hum"
+    },
+    "eye_buckets": [
+      "wild_drip",
+      "ember_step",
+      "focus_lens",
+      "cascade_hum",
+      "sticky_jam",
+      "spark_line",
+      "crumb_guard"
+    ],
+    "hand": {
+      "Katana": "rusty_coil",
+      "Sniper": "rusty_coil",
+      "Pixel Bolt": "rusty_coil",
+      "Umbrella": "oven_mitt",
+      "Broom": "oven_mitt",
+      "Phone": "bread_tie",
+      "Ledger": "bread_tie",
+      "Never Stop": "bread_tie",
+      "Coffee": "popup_spring",
+      "Serum": "popup_spring",
+      "Dirty sprite": "popup_spring",
+      "Bong": "popup_spring",
+      "Joint": "oven_mitt",
+      "Cigarro": "rusty_coil",
+      "None": null
+    },
+    "accessories": {
+      "Crown": "golden_toast",
+      "Halo": "golden_toast",
+      "Umbrella": "oven_mitt",
+      "Cowboy": "bread_tie",
+      "Dad cap": "bread_tie",
+      "KEK beanie": "bread_tie",
+      "Skulrz beanie": "bread_tie",
+      "PIF Snapback": "popup_spring",
+      "Rescue Throwy Snapback": "popup_spring",
+      "Ganja Durag": "popup_spring",
+      "Purple Durag": "popup_spring",
+      "Devil horns": "rusty_coil",
+      "Faroukh Head": "rusty_coil",
+      "JimmyOrJohnny": "rusty_coil",
+      "Koi": "oven_mitt",
+      "SkulRWiz": "popup_spring",
+      "BrownPaper Bag": "bread_tie",
+      "None": null
+    },
+    "item_buckets": [
+      "oven_mitt",
+      "popup_spring",
+      "rusty_coil",
+      "bread_tie"
+    ],
+    "elements": {
+      "None": null,
+      "SkulRth": "bone_affinity",
+      "SkulEctric": "spark_affinity"
+    },
+    "body_passive": {
+      "Chrome Bot": "mirror_shell",
+      "Phantom": "mirror_shell",
+      "Blue": "core_charge",
+      "Ice": "core_charge",
+      "Red": "overclock",
+      "Magma": "overclock",
+      "Ghost": "phase_step",
+      "White": "phase_step",
+      "Pink": "requiem",
+      "Gold": "requiem",
+      "Green": "ooze",
+      "Leaf": "ooze",
+      "Zomby": "ooze"
+    }
+  }
+}

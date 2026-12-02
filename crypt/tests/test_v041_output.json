@@ -1,0 +1,724 @@
+{
+  "url": "http://127.0.0.1:8931/index.html",
+  "seconds": 35.5,
+  "passed": 13,
+  "total": 13,
+  "results": {
+    "v041_version": {
+      "ok": true,
+      "info": "0.10.8"
+    },
+    "v041_gun_and_crack_sprites": {
+      "ok": true,
+      "info": {
+        "miss": [],
+        "n": 8
+      }
+    },
+    "v041_gen_doors_never_blocked": {
+      "ok": true,
+      "info": {
+        "errs": [],
+        "nerr": 0,
+        "doorBlk": 0,
+        "nProp": 6870,
+        "floors": 240
+      }
+    },
+    "v041_hits_to_break_per_hero": {
+      "ok": true,
+      "info": {
+        "toasty_screen": {
+          "n": 2,
+          "hps": [
+            3.5,
+            0
+          ],
+          "dead": true,
+          "sgrid": false,
+          "bSolid": false,
+          "cracked": 1,
+          "dmg": 3.5,
+          "max": 7,
+          "k": "screen"
+        },
+        "toasty_crate": {
+          "n": 2,
+          "hps": [
+            3.5,
+            0
+          ],
+          "dead": true,
+          "sgrid": false,
+          "bSolid": false,
+          "cracked": 1,
+          "dmg": 3.5,
+          "max": 7,
+          "k": "crate"
+        },
+        "toasty_table": {
+          "n": 2,
+          "hps": [
+            3.5,
+            0
+          ],
+          "dead": true,
+          "sgrid": false,
+          "bSolid": false,
+          "cracked": 1,
+          "dmg": 3.5,
+          "max": 7,
+          "k": "table"
+        },
+        "toasty_tomb": {
+          "n": 2,
+          "hps": [
+            3.5,
+            0
+          ],
+          "dead": true,
+          "sgrid": false,
+          "bSolid": false,
+          "cracked": 1,
+          "dmg": 3.5,
+          "max": 7,
+          "k": "tv"
+        },
+        "butter_screen": {
+          "n": 2,
+          "hps": [
+            2,
+            -3
+          ],
+          "dead": true,
+          "sgrid": false,
+          "bSolid": false,
+          "cracked": 1,
+          "dmg": 5,
+          "max": 7,
+          "k": "screen"
+        },
+        "butter_crate": {
+          "n": 2,
+          "hps": [
+            2,
+            -3
+          ],
+          "dead": true,
+          "sgrid": false,
+          "bSolid": false,
+          "cracked": 1,
+          "dmg": 5,
+          "max": 7,
+          "k": "crate"
+        },
+        "butter_table": {
+          "n": 2,
+          "hps": [
+            2,
+            -3
+          ],
+          "dead": true,
+          "sgrid": false,
+          "bSolid": false,
+          "cracked": 1,
+          "dmg": 5,
+          "max": 7,
+          "k": "table"
+        },
+        "butter_tomb": {
+          "n": 2,
+          "hps": [
+            2,
+            -3
+          ],
+          "dead": true,
+          "sgrid": false,
+          "bSolid": false,
+          "cracked": 1,
+          "dmg": 5,
+          "max": 7,
+          "k": "tv"
+        },
+        "glitch_screen": {
+          "n": 3,
+          "hps": [
+            4.6,
+            2.2,
+            -0.2
+          ],
+          "dead": true,
+          "sgrid": false,
+          "bSolid": false,
+          "cracked": 2,
+          "dmg": 2.4,
+          "max": 7,
+          "k": "screen"
+        },
+        "glitch_crate": {
+          "n": 3,
+          "hps": [
+            4.6,
+            2.2,
+            -0.2
+          ],
+          "dead": true,
+          "sgrid": false,
+          "bSolid": false,
+          "cracked": 2,
+          "dmg": 2.4,
+          "max": 7,
+          "k": "crate"
+        },
+        "glitch_table": {
+          "n": 3,
+          "hps": [
+            4.6,
+            2.2,
+            -0.2
+          ],
+          "dead": true,
+          "sgrid": false,
+          "bSolid": false,
+          "cracked": 2,
+          "dmg": 2.4,
+          "max": 7,
+          "k": "table"
+        },
+        "glitch_tomb": {
+          "n": 3,
+          "hps": [
+            4.6,
+            2.2,
+            -0.2
+          ],
+          "dead": true,
+          "sgrid": false,
+          "bSolid": false,
+          "cracked": 2,
+          "dmg": 2.4,
+          "max": 7,
+          "k": "tv"
+        },
+        "pyrite_screen": {
+          "n": 3,
+          "hps": [
+            4,
+            1,
+            -2
+          ],
+          "dead": true,
+          "sgrid": false,
+          "bSolid": false,
+          "cracked": 2,
+          "dmg": 3,
+          "max": 7,
+          "k": "screen"
+        },
+        "pyrite_crate": {
+          "n": 3,
+          "hps": [
+            4,
+            1,
+            -2
+          ],
+          "dead": true,
+          "sgrid": false,
+          "bSolid": false,
+          "cracked": 2,
+          "dmg": 3,
+          "max": 7,
+          "k": "crate"
+        },
+        "pyrite_table": {
+          "n": 3,
+          "hps": [
+            4,
+            1,
+            -2
+          ],
+          "dead": true,
+          "sgrid": false,
+          "bSolid": false,
+          "cracked": 2,
+          "dmg": 3,
+          "max": 7,
+          "k": "table"
+        },
+        "pyrite_tomb": {
+          "n": 3,
+          "hps": [
+            4,
+            1,
+            -2
+          ],
+          "dead": true,
+          "sgrid": false,
+          "bSolid": false,
+          "cracked": 2,
+          "dmg": 3,
+          "max": 7,
+          "k": "tv"
+        }
+      }
+    },
+    "v041_passable_after_break": {
+      "ok": true,
+      "info": {
+        "blocked": true,
+        "open": true,
+        "walked": true,
+        "dead": true,
+        "shards": 14,
+        "px": 120,
+        "py": 72
+      }
+    },
+    "v041_heavy_instant_enemy_chips": {
+      "ok": true,
+      "info": {
+        "insta": true,
+        "chip3": {
+          "hp": 4.8999999999999995,
+          "dead": false
+        },
+        "enemyHits": 10,
+        "enemyDead": true,
+        "chipAlive": true
+      }
+    },
+    "v041_flipped_table_breaks_in_2_3": {
+      "ok": true,
+      "info": {
+        "pass": true,
+        "blk": true,
+        "hp": 7,
+        "n": 2,
+        "dead": true,
+        "open": true
+      }
+    },
+    "v041_hub_props_unaffected": {
+      "ok": true,
+      "info": {
+        "kind": "hub",
+        "furn": null,
+        "init": false,
+        "nSolid": 25,
+        "tombs": 5,
+        "g2": 2,
+        "theme": "hub"
+      }
+    },
+    "v041_gun_drawn_per_hero": {
+      "ok": true,
+      "info": {
+        "toasty": {
+          "id": "toasty",
+          "spr": "g_toasty",
+          "ang": 0,
+          "aim": [
+            1,
+            0
+          ],
+          "muzzle": [
+            52.9,
+            117.4
+          ],
+          "hand": [
+            43.4,
+            118.4
+          ],
+          "kick": 0,
+          "wpn": null
+        },
+        "butter": {
+          "id": "butter",
+          "spr": "g_butter",
+          "ang": 0,
+          "aim": [
+            1,
+            0
+          ],
+          "muzzle": [
+            53.4,
+            116.9
+          ],
+          "hand": [
+            43.4,
+            118.4
+          ],
+          "kick": 0,
+          "wpn": null
+        },
+        "glitch": {
+          "id": "glitch",
+          "spr": "g_glitch",
+          "ang": 0,
+          "aim": [
+            1,
+            0
+          ],
+          "muzzle": [
+            52.9,
+            117.9
+          ],
+          "hand": [
+            43.4,
+            118.4
+          ],
+          "kick": 0,
+          "wpn": null
+        },
+        "pyrite": {
+          "id": "pyrite",
+          "spr": "g_pyrite",
+          "ang": 0,
+          "aim": [
+            1,
+            0
+          ],
+          "muzzle": [
+            52.9,
+            117.4
+          ],
+          "hand": [
+            43.4,
+            118.4
+          ],
+          "kick": 0,
+          "wpn": null
+        }
+      }
+    },
+    "v041_gun_angle_follows_aim": {
+      "ok": true,
+      "info": {
+        "r": {
+          "ang": 0,
+          "aim": [
+            1,
+            0
+          ],
+          "muzzle": [
+            92.9,
+            77.4
+          ],
+          "hand": [
+            83.4,
+            78.4
+          ]
+        },
+        "l": {
+          "ang": 3.141592653589793,
+          "aim": [
+            -1,
+            0
+          ],
+          "muzzle": [
+            67.1,
+            77.4
+          ],
+          "hand": [
+            76.6,
+            78.4
+          ]
+        },
+        "u": {
+          "ang": -1.5707963267948966,
+          "aim": [
+            0,
+            -1
+          ],
+          "muzzle": [
+            79,
+            66.7
+          ],
+          "hand": [
+            80,
+            76.2
+          ]
+        },
+        "d": {
+          "ang": 1.5707963267948966,
+          "aim": [
+            0,
+            1
+          ],
+          "muzzle": [
+            81,
+            90.1
+          ],
+          "hand": [
+            80,
+            80.6
+          ]
+        },
+        "ur": {
+          "ang": -0.7853981633974483,
+          "aim": [
+            1,
+            -1
+          ],
+          "muzzle": [
+            88.41,
+            69.42
+          ],
+          "hand": [
+            82.4,
+            76.84
+          ]
+        }
+      }
+    },
+    "v041_gun_muzzle_spawns_shots": {
+      "ok": true,
+      "info": {
+        "dM": 2.200000000000003,
+        "dB": 11.011357772772621,
+        "shot": [
+          90.7,
+          77.4
+        ],
+        "muzzle": [
+          92.9,
+          77.4
+        ],
+        "kick": 3.4,
+        "err": {
+          "sprites": {
+            "toasty": {
+              "id": "toasty",
+              "spr": "g_toasty",
+              "ang": 0,
+              "aim": [
+                1,
+                0
+              ],
+              "muzzle": [
+                52.9,
+                117.4
+              ],
+              "hand": [
+                43.4,
+                118.4
+              ],
+              "kick": 0,
+              "wpn": null
+            },
+            "butter": {
+              "id": "butter",
+              "spr": "g_butter",
+              "ang": 0,
+              "aim": [
+                1,
+                0
+              ],
+              "muzzle": [
+                53.4,
+                116.9
+              ],
+              "hand": [
+                43.4,
+                118.4
+              ],
+              "kick": 0,
+              "wpn": null
+            },
+            "glitch": {
+              "id": "glitch",
+              "spr": "g_glitch",
+              "ang": 0,
+              "aim": [
+                1,
+                0
+              ],
+              "muzzle": [
+                52.9,
+                117.9
+              ],
+              "hand": [
+                43.4,
+                118.4
+              ],
+              "kick": 0,
+              "wpn": null
+            },
+            "pyrite": {
+              "id": "pyrite",
+              "spr": "g_pyrite",
+              "ang": 0,
+              "aim": [
+                1,
+                0
+              ],
+              "muzzle": [
+                52.9,
+                117.4
+              ],
+              "hand": [
+                43.4,
+                118.4
+              ],
+              "kick": 0,
+              "wpn": null
+            }
+          },
+          "angs": {
+            "r": {
+              "ang": 0,
+              "aim": [
+                1,
+                0
+              ],
+              "muzzle": [
+                92.9,
+                77.4
+              ],
+              "hand": [
+                83.4,
+                78.4
+              ]
+            },
+            "l": {
+              "ang": 3.141592653589793,
+              "aim": [
+                -1,
+                0
+              ],
+              "muzzle": [
+                67.1,
+                77.4
+              ],
+              "hand": [
+                76.6,
+                78.4
+              ]
+            },
+            "u": {
+              "ang": -1.5707963267948966,
+              "aim": [
+                0,
+                -1
+              ],
+              "muzzle": [
+                79,
+                66.7
+              ],
+              "hand": [
+                80,
+                76.2
+              ]
+            },
+            "d": {
+              "ang": 1.5707963267948966,
+              "aim": [
+                0,
+                1
+              ],
+              "muzzle": [
+                81,
+                90.1
+              ],
+              "hand": [
+                80,
+                80.6
+              ]
+            },
+            "ur": {
+              "ang": -0.7853981633974483,
+              "aim": [
+                1,
+                -1
+              ],
+              "muzzle": [
+                88.41,
+                69.42
+              ],
+              "hand": [
+                82.4,
+                76.84
+              ]
+            }
+          },
+          "dM": 2.200000000000003,
+          "dB": 11.011357772772621,
+          "shotN": 1,
+          "kick": 3.4,
+          "before": "toasty",
+          "after": "toastgun",
+          "beam": "beam",
+          "ids": [
+            {
+              "k": "toastgun",
+              "spr": "g_toastgun",
+              "ok": true
+            },
+            {
+              "k": "beam",
+              "spr": "g_beam",
+              "ok": true
+            },
+            {
+              "k": "crumbler",
+              "spr": "g_crumbler",
+              "ok": true
+            },
+            {
+              "k": "bagel",
+              "spr": "g_bagel",
+              "ok": true
+            }
+          ],
+          "muzzle": [
+            92.9,
+            77.4
+          ],
+          "shot": [
+            90.7,
+            77.4
+          ],
+          "body": [
+            80,
+            80
+          ]
+        }
+      }
+    },
+    "v041_gun_sprite_swaps_on_weapon": {
+      "ok": true,
+      "info": {
+        "before": "toasty",
+        "after": "toastgun",
+        "beam": "beam",
+        "ids": [
+          {
+            "k": "toastgun",
+            "spr": "g_toastgun",
+            "ok": true
+          },
+          {
+            "k": "beam",
+            "spr": "g_beam",
+            "ok": true
+          },
+          {
+            "k": "crumbler",
+            "spr": "g_crumbler",
+            "ok": true
+          },
+          {
+            "k": "bagel",
+            "spr": "g_bagel",
+            "ok": true
+          }
+        ]
+      }
+    },
+    "v041_no_console_errors": {
+      "ok": true,
+      "info": []
+    }
+  },
+  "errors": []
+}

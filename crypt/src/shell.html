@@ -1,0 +1,118 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="crypt-version" content="__VERSION__">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#000000"><meta name="description" content="Mr. Toasty's Crypt: a glitched-out room-by-room roguelike from Therapy Toaster. Free to play in your browser.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%23000'/%3E%3Cpath d='M3 3h10v7H3z' fill='%23f4f1e8'/%3E%3Cpath d='M3 6h10v2H3z' fill='%23ffd400'/%3E%3Cpath d='M5 6h2v2H5zM9 6h2v2H9z' fill='%23000'/%3E%3Cpath d='M5 10h6v3H5z' fill='%23f4f1e8'/%3E%3C/svg%3E">
+<title>MR. TOASTY'S CRYPT — Therapy Toaster</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Anton&family=Press+Start+2P&display=swap" rel="stylesheet">
+<style>
+:root{--y:#FFD400;--m:#ff2bd6;--c:#00f0ff;--sat:env(safe-area-inset-top,0px);--sab:env(safe-area-inset-bottom,0px);--sal:env(safe-area-inset-left,0px);--sar:env(safe-area-inset-right,0px)}
+html,body{margin:0;height:100%;background:#000;overflow:hidden;color:var(--y);font-family:'Press Start 2P',monospace;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}
+#c{position:fixed;inset:0;width:100vw;height:100vh;display:block;cursor:crosshair;touch-action:none;-webkit-touch-callout:none}
+#scan{position:fixed;inset:0;pointer-events:none;z-index:2;background:repeating-linear-gradient(0deg,rgba(0,0,0,.22) 0 1px,transparent 1px 3px);mix-blend-mode:multiply}
+body.noscan #scan{display:none}
+body.crt #scan{background:repeating-linear-gradient(0deg,rgba(0,0,0,.38) 0 1px,transparent 1px 3px),repeating-linear-gradient(90deg,rgba(255,0,80,.07) 0 1px,rgba(0,255,120,.05) 1px 2px,rgba(0,120,255,.07) 2px 3px);display:block}
+body.crt #vig{box-shadow:inset 0 0 18vmin 4vmin rgba(0,0,0,.85)}body.crt #c{filter:saturate(1.15) contrast(1.06)}
+#perkCards{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:6px}.perkc{border-color:var(--m)!important;animation:pk 1.6s infinite}.perkc:hover,.perkc:focus{border-color:var(--y)!important;transform:translateY(-3px)}
+@keyframes pk{0%,100%{box-shadow:3px 3px 0 var(--c)}50%{box-shadow:-3px 3px 0 var(--m)}}
+#oArt{display:none;width:min(300px,40vw,34vh);image-rendering:pixelated;height:auto}#over.won #oArt{display:block}#over.won h2{color:var(--y);text-shadow:3px 0 var(--m),-3px 0 var(--c)}
+#oUnl{color:var(--y);font-size:9px;margin:2px}
+#vig,#hurt{position:fixed;inset:0;pointer-events:none;z-index:1}#vig{background:radial-gradient(ellipse 62% 64% at 50% 54%,rgba(0,0,0,0) 55%,rgba(0,0,0,.55) 82%,rgba(0,0,0,.85) 100%)}
+#hurt{opacity:0;background:radial-gradient(ellipse 60% 62% at 50% 50%,rgba(255,32,69,0) 50%,rgba(255,32,69,.55) 100%)}
+.ov{position:fixed;inset:0;display:none;flex-direction:column;align-items:center;justify-content:safe center;text-align:center;overflow:auto;z-index:10;background:rgba(0,0,0,.86);padding:max(10px,env(safe-area-inset-top,0px)) max(10px,env(safe-area-inset-right,0px)) max(10px,env(safe-area-inset-bottom,0px)) max(10px,env(safe-area-inset-left,0px));box-sizing:border-box;touch-action:pan-y;-webkit-touch-callout:none}
+.ov.show{display:flex}
+#title{background:radial-gradient(ellipse at 50% 45%,rgba(0,0,0,.35),rgba(0,0,0,.82) 75%)}
+#logo{display:none;max-width:min(86vw,760px);max-height:min(52vh,430px);image-rendering:auto;-webkit-mask-image:radial-gradient(ellipse 72% 70% at 50% 50%,#000 58%,transparent 100%);mask-image:radial-gradient(ellipse 72% 70% at 50% 50%,#000 58%,transparent 100%);animation:lg 4s steps(1) infinite}
+body.haslogo #logo{display:block}body.haslogo #title h1{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+#title .sub{display:none;font-family:Anton,Impact,sans-serif;color:#fff;letter-spacing:6px;font-size:min(3.2vw,4.4vh,26px);margin-top:-1vh}body.haslogo #title .sub{display:block}
+@keyframes lg{0%,94%,100%{transform:none;filter:none}95%{transform:translate(3px,0);filter:hue-rotate(60deg) saturate(1.6)}97%{transform:translate(-3px,1px)}}
+h1{font-family:Anton,Impact,sans-serif;font-weight:400;margin:0;line-height:.92;letter-spacing:2px;color:var(--y);text-shadow:4px 0 var(--m),-4px 0 var(--c);font-size:min(11vw,15vh,120px)}
+h1 small{display:block;font-size:.34em;color:#fff;text-shadow:none;letter-spacing:7px}
+h2{font-family:Anton,Impact,sans-serif;font-weight:400;margin:4px 0 10px;color:var(--y);text-shadow:2px 0 var(--m),-2px 0 var(--c);font-size:min(6vw,8vh,52px);letter-spacing:1px}
+p{font-size:clamp(7px,1.15vw,11px);line-height:2;color:#ddd;max-width:760px;margin:6px auto}
+.btn{font:inherit;background:var(--y);color:#000;border:0;padding:min(12px,2.4vh) 18px;margin:min(8px,1.6vh) 6px;cursor:pointer;font-size:clamp(9px,1.3vw,13px);box-shadow:4px 4px 0 var(--m);text-transform:uppercase;min-height:44px;min-width:44px;box-sizing:border-box}
+.btn:hover,.btn:focus-visible{background:#fff;outline:none}.btn.alt{background:#111;color:var(--y);border:2px solid var(--y);box-shadow:4px 4px 0 var(--c)}
+.btn[disabled]{opacity:.35;cursor:default}
+.quip{color:var(--m);font-size:clamp(7px,1vw,10px);margin:min(12px,2vh) 0;min-height:1em}
+.glitch{animation:gl 3.2s steps(1) infinite}@keyframes gl{0%,92%,100%{transform:none;filter:none}93%{transform:translate(4px,-1px) skewX(8deg);filter:hue-rotate(90deg)}95%{transform:translate(-5px,1px);clip-path:inset(30% 0 40% 0)}97%{transform:translate(2px,0);filter:invert(1)}}
+#cards{display:flex;flex-wrap:wrap;gap:min(14px,2vw);justify-content:center;margin:6px 0}
+.card{width:min(190px,26vw);background:#0b0a0f;border:2px solid #333;padding:min(10px,1.6vh) 8px;cursor:pointer;position:relative;color:#ddd;font:inherit;text-align:center}
+.card.sel{border-color:var(--y);box-shadow:0 0 0 2px var(--m),6px 6px 0 var(--c)}
+.card.lock{opacity:.5}.card canvas{width:min(96px,13vw,22vh);height:min(96px,13vw,22vh);image-rendering:pixelated;display:block;margin:0 auto}
+.card b{display:block;color:var(--y);font-size:clamp(8px,1.1vw,11px);margin:4px 0}.card i{display:block;font-style:normal;color:var(--m);font-size:clamp(6px,.85vw,9px);margin-bottom:4px}
+.card small{display:block;font-size:clamp(6px,.8vw,8px);line-height:1.8;color:#bbb}
+.stats{display:grid;grid-template-columns:auto auto;gap:2px 8px;font-size:clamp(6px,.8vw,8px);text-align:left;margin:4px auto 0;width:max-content;max-width:100%}.card .stats{width:100%;grid-template-columns:auto 1fr;font-size:clamp(5px,.7vw,7px)}.card .stats span:nth-child(even){word-break:break-word}
+.stats span:nth-child(odd){color:#888}
+#panel .list{display:flex;flex-direction:column;gap:6px;width:min(640px,94vw);margin:6px 0}
+.row{display:flex;align-items:center;gap:10px;background:#0b0a0f;border:2px solid #333;padding:6px 8px;text-align:left;font:inherit;color:#ddd;cursor:pointer;min-height:44px;box-sizing:border-box}
+.row:hover,.row:focus-visible{border-color:var(--y);outline:none}.row[disabled]{opacity:.45;cursor:default}.row.own{border-color:#2a5;opacity:.75;cursor:default}
+.row canvas{width:36px;height:36px;image-rendering:pixelated;flex:none}.row .t{flex:1;font-size:clamp(7px,1vw,10px);line-height:1.7}.row .t em{display:block;font-style:normal;color:#999;font-size:.85em}
+.row .pr{color:var(--y);font-size:clamp(8px,1.1vw,11px);white-space:nowrap}
+#gold{color:var(--y)}
+.set{display:flex;align-items:center;justify-content:space-between;gap:16px;width:min(420px,90vw);font-size:clamp(8px,1vw,10px);margin:6px 0;color:#ddd}
+.set input[type=range]{width:45%}
+.set button{font:inherit;font-size:inherit;background:#111;color:var(--y);border:2px solid var(--y);padding:6px 10px;min-width:70px;min-height:44px;cursor:pointer;box-sizing:border-box}
+#rot{display:none}
+/* touch */
+#tc{display:none;position:fixed;inset:0;z-index:5;pointer-events:none}body.touch.playing #tc{display:block}
+.joy{position:fixed;width:116px;height:116px;margin:-58px 0 0 -58px;border:2px solid rgba(255,212,0,.5);background:rgba(0,0,0,.25);border-radius:50%;pointer-events:none}
+.joy .kn{position:absolute;left:50%;top:50%;width:46px;height:46px;margin:-23px 0 0 -23px;border-radius:50%;background:rgba(255,212,0,.7)}
+.joy:before{position:absolute;left:-20px;right:-20px;top:-17px;text-align:center;font-size:8px;color:var(--y);text-shadow:1px 1px 0 #000}
+#jl:before{content:'MOVE'}#jr:before{content:'AIM + FIRE'}#jr .kn{background:rgba(255,43,214,.65)}
+#jr .kn:after{content:'FIRE';position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:7px;color:#000}
+.joy.on{border-color:var(--y);background:rgba(0,0,0,.35)}
+.tb{position:fixed;pointer-events:auto;font:inherit;font-size:8px;background:rgba(0,0,0,.55);color:var(--y);border:2px solid rgba(255,212,0,.6);padding:0;width:44px;height:44px;min-width:44px;min-height:44px;touch-action:none;-webkit-touch-callout:none;box-sizing:border-box}
+.tb.act{border-radius:50%;font-size:9px;color:#fff;border-color:rgba(0,240,255,.75);background:rgba(0,30,40,.5);box-shadow:0 0 10px rgba(0,240,255,.25)}
+#tBlank{border-color:rgba(246,211,107,.8);color:#f6d36b;background:rgba(40,30,0,.5);font-size:7px}
+#tBomb{border-color:rgba(255,138,0,.9);color:#ffb040;background:rgba(40,20,0,.55);font-size:7px}
+#tSpec{border-color:rgba(255,43,214,.85);color:#ffb0ec;font-size:7px;background:conic-gradient(rgba(255,43,214,.5) calc(var(--p,1)*360deg),rgba(40,0,30,.55) 0)}
+body.inhub .tb.act{display:none}
+.tb.act.hit{transform:scale(.9);background:rgba(0,240,255,.45)}.tb.act.dim{opacity:.45}
+#tPause,#tMap{width:44px;height:44px;font-size:9px}
+#tPause{top:max(8px,var(--sat));left:max(8px,var(--sal))}
+#tMap{top:max(8px,var(--sat));right:max(8px,var(--sar))}
+@media (orientation:portrait){body.touch.playing #rot{display:block;position:fixed;left:54px;right:54px;top:max(12px,calc(var(--sat) + 8px));text-align:center;font-size:7px;color:#bbb;z-index:6;pointer-events:none;text-shadow:1px 1px #000}}
+#howTo{z-index:12;background:rgba(0,0,0,.9)}
+#howTo .howGrid{display:grid;grid-template-columns:1fr 1fr;gap:10px;width:min(520px,94vw);margin:8px auto;font-size:clamp(8px,2.6vw,11px);line-height:1.7;color:#fff}
+#howTo .howGrid div{border:2px solid var(--y);padding:12px 8px;min-height:44px;background:#0b0a0f}
+#howTo p{color:#ddd;max-width:520px}
+#waCap{position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom,0px) + 10px);transform:translateX(-50%) translateY(8px);max-width:min(560px,62vw);padding:6px 10px;background:rgba(11,10,15,.9);border:2px solid #c8862a;box-shadow:2px 0 0 #ff2bd6,-2px 0 0 #00f0ff;color:#f4f1e8;font-size:clamp(7px,1.6vw,10px);line-height:1.6;text-align:center;opacity:0;transition:opacity .18s,transform .18s;pointer-events:none;z-index:6}
+#waCap.own{border-color:#ffd400}#waCap.show{opacity:1;transform:translateX(-50%) translateY(0)}#waCap b{display:block;color:#ffd400;font-weight:400}#waCap span{display:block;color:#b9b2a2;font-size:.85em}
+#waCredits{z-index:12;background:rgba(0,0,0,.92)}#waList{width:min(720px,94vw);max-height:62vh;overflow:auto;touch-action:pan-y;-webkit-overflow-scrolling:touch;text-align:left;border:2px solid #c8862a;box-shadow:3px 3px 0 #ff2bd6;padding:8px 10px;background:#0b0a0f;box-sizing:border-box}
+#waList h3{font-family:Anton,Impact,sans-serif;font-weight:400;color:#00f0ff;margin:10px 0 4px;font-size:clamp(12px,2.4vw,18px);letter-spacing:1px}#waList .waSum{color:#ff2bd6;font-size:clamp(7px,1.5vw,9px);line-height:1.7;margin:2px 0 6px}
+#waList .waRow{border-top:1px solid #2a2733;padding:5px 0;font-size:clamp(7px,1.4vw,9px);line-height:1.7}#waList .waRow b{display:block;color:#ffd400;font-weight:400}#waList .waRow span{display:block;color:#b9b2a2;font-family:monospace;font-size:1.15em}
+</style><script src="https://therapytoaster.github.io/tt-live/arcade/hs-report-v1.js" data-slug="crypt"></script></head><body>
+<canvas id="c"></canvas><div id="vig"></div><div id="hurt"></div><div id="scan"></div>
+<div id="rot">PORTRAIT WORKS · LANDSCAPE IS ROOMIER ↻</div>
+<div id="title" class="ov show">
+ __LOGO__
+ <h1 class="glitch">MR. TOASTY'S<br>CRYPT<small>A NO SIGNAL SKULLZ ROGUELIKE</small></h1><div class="sub">A NO SIGNAL SKULLZ ROGUELIKE</div>
+ <div class="quip" id="quip"></div>
+ <div><button class="btn" id="bDescend">DESCEND</button><button class="btn alt" id="bHub">THE CRYPT (TOWN)</button><button class="btn alt" id="bSetT">⚙</button></div>
+ <p id="tHint"></p>
+ <p style="color:#666">v__VERSION__ · FREE TO PLAY · THERAPYTOASTER.COM</p>
+</div>
+<div id="select" class="ov"><h2>PICK YOUR SKULL</h2><div id="cards"></div><div><button class="btn" id="bGo">DESCEND ▼</button><button class="btn alt" id="bBackSel">BACK</button></div></div>
+<div id="panel" class="ov"><h2 id="pTitle"></h2><p id="pSay"></p><div style="font-size:10px">GOLD: <span id="gold">0</span></div><div class="list" id="pList"></div><button class="btn" id="bClose">CLOSE</button></div>
+<div id="pause" class="ov"><h2>PAUSED</h2><div id="pItems" style="max-width:640px;font-size:8px;line-height:2;color:#ccc"></div><div id="setBox"></div>
+ <div><button class="btn" id="bResume">RESUME</button><button class="btn alt" id="bHowPause">HOW TO PLAY</button><button class="btn alt" id="bQuit">ABANDON RUN</button></div></div>
+<div id="settings" class="ov"><h2>SETTINGS</h2><div id="setBox2"></div><div><button class="btn alt" id="bHowSet">HOW TO PLAY</button><button class="btn" id="bSetClose">DONE</button></div></div>
+<div id="perk" class="ov"><h2>PICK A GLITCH</h2><p id="perkSub" style="color:var(--c);font-size:9px"></p><div id="perkCards"></div></div>
+<div id="over" class="ov"><canvas id="oArt" width="200" height="120"></canvas><h2 id="oTitle"></h2><p id="oLine" style="color:var(--m)"></p><p id="oUnl"></p><div id="oStats" class="stats" style="font-size:9px"></div><div><button class="btn" id="bToHub">RETURN TO THE CRYPT</button></div></div>
+<div id="waCap"><b></b><span></span></div>
+<div id="waCredits" class="ov"><h2>WALL ART CREDITS</h2><div id="waList"></div><div><button class="btn" id="bWaClose">CLOSE</button></div></div>
+<div id="howTo" class="ov">
+ <h2>HOW TO PLAY</h2>
+ <div class="howGrid">
+  <div>LEFT STICK<br>MOVE</div>
+  <div>RIGHT STICK<br>AIM + SHOOT</div>
+  <div>ROLL · SPECIAL · BOMB</div>
+  <div>TAP TO INTERACT</div>
+ </div>
+ <p>LEFT THUMB MOVES. RIGHT THUMB AIMS AND SHOOTS. BUTTONS NEXT TO THE AIM STICK ARE ROLL, SPECIAL, AND BOMB. TAP (OR WALK INTO) PEOPLE AND ITEMS TO TALK OR PICK THEM UP.</p>
+ <button class="btn" id="bHowGo">TAP TO GO</button>
+</div>
+<div id="tc"><div class="joy" id="jl"><div class="kn"></div></div><div class="joy" id="jr"><div class="kn"></div></div>
+ <button class="tb" id="tPause">II</button><button class="tb" id="tMap">MAP</button><button class="tb act" id="tRoll">ROLL</button><button class="tb act" id="tBlank">BLANK</button><button class="tb act" id="tBomb">BOMB</button><button class="tb act" id="tSpec">SPECIAL</button></div>
+<script>
+__GAME__
+</script></body></html>
